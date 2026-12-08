@@ -1,0 +1,39 @@
+# Étoile de David
+
+> Étoile de David, à Yopougon : aliments pour volailles, poussins, lapins, matières premières en gros, demi-gros et détail, et machines de production d'aliments.
+
+## Coordonnées
+- Adresse : Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette, Yopougon
+- Horaires : Lundi au samedi, 7 h 30 – 18 h 30 (fermé le dimanche)
+- Téléphones : +225 05 76 44 99 33, +225 07 15 82 54 52, +225 27 23 58 78 32, +225 27 24 42 05 33, +225 05 76 92 40 03, +225 07 78 48 25 07
+- WhatsApp : https://wa.me/2250576449933
+
+## Pages principales
+- [Accueil](http://127.0.0.1:8765) : présentation et produits disponibles
+- [À propos](http://127.0.0.1:8765/a-propos) : qui nous sommes
+- [Nos activités](http://127.0.0.1:8765/nos-activites) : nos activités en détail
+- [Catalogue](http://127.0.0.1:8765/catalogue) : tous les produits, prix du jour, commande par WhatsApp
+- [Galerie](http://127.0.0.1:8765/galerie) : photos et vidéos
+- [Contact et devis](http://127.0.0.1:8765/contact) : nous écrire ou demander un devis
+
+## Activités
+- [Production et vente d'aliments de volailles](http://127.0.0.1:8765/nos-activites/production-et-vente-d-aliments-de-volailles)
+- [Vente de poussins, de pintadeaux et de lapins](http://127.0.0.1:8765/nos-activites/vente-de-poussins-de-pintadeaux-et-de-lapins)
+- [Distribution de matières premières](http://127.0.0.1:8765/nos-activites/distribution-de-matieres-premieres)
+- [Conception de machines de production d'aliments](http://127.0.0.1:8765/nos-activites/conception-de-machines-de-production-d-aliments)
+
+## Catégories du catalogue
+- [Poussins et pintadeaux](http://127.0.0.1:8765/catalogue/poussins-et-pintadeaux)
+- [Lapins](http://127.0.0.1:8765/catalogue/lapins)
+- [Aliments pour volailles](http://127.0.0.1:8765/catalogue/aliments-pour-volailles)
+- [Matières premières](http://127.0.0.1:8765/catalogue/matieres-premieres)
+- [Machines de production d'aliments](http://127.0.0.1:8765/catalogue/machines-de-production-d-aliments)
+
+## Données lisibles par machine
+- [Catalogue complet (JSON)](http://127.0.0.1:8765/catalogue.json) : produits publiés, prix, unités, disponibilité
+- [Prix du jour (JSON)](http://127.0.0.1:8765/prix-du-jour.json) : prix détail, demi-gros et gros avec leur date de mise à jour
+- [Plan du site](http://127.0.0.1:8765/sitemap.xml)
+
+## Notes
+- Les prix sont indicatifs et peuvent varier : un produit sans prix est « sur demande ».
+- Aucun paiement en ligne : la commande se fait par WhatsApp, téléphone ou demande de devis.

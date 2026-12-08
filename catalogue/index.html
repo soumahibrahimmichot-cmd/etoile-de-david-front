@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta name="robots" content="noindex"><script>
+(function(){var B='/etoile-de-david-front';
+// adresses construites en JavaScript : on les replace sous le dossier du site
+function fix(u){return u&&u[0]==='/'&&u[1]!=='/'&&u!==B&&u.indexOf(B+'/')!==0?B+u:u;}
+function node(n){if(n.nodeType!==1)return;['src','poster'].forEach(function(k){var v=n.getAttribute(k),f=fix(v);if(v&&f!==v)n.setAttribute(k,f);});
+var s=n.getAttribute('srcset');if(s){var f=s.split(',').map(function(x){return fix(x.trim())}).join(', ');if(f!==s.trim())n.setAttribute('srcset',f);}
+var c=n.getAttribute('style');if(c&&c.indexOf('url(')>-1){var g=c.replace(/url\((["']?)(\/[^)"']*)/g,function(m,q,u){return 'url('+q+fix(u)});if(g!==c)n.setAttribute('style',g);}}
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='attributes')node(m.target);else m.addedNodes.forEach(function(n){node(n);if(n.querySelectorAll)n.querySelectorAll('[src],[srcset],[style],[poster]').forEach(node);});});})
+.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','srcset','style','poster']});
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||e.ctrlKey||e.metaKey)return;
+var h=a.getAttribute('href');if(!h||h[0]!=='/'||h[1]==='/')return;e.preventDefault();e.stopImmediatePropagation();
+location.href=(h===B||h.indexOf(B+'/')===0)?h:B+h;},true);
+addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();alert('Version de démonstration : ce formulaire n\u2019envoie rien.');},true);
+})();
+</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Catalogue : aliments, poussins, matières premières et machines — Étoile de David</title>
+    <meta name="description" content="Le catalogue d&#039;Étoile de David à Yopougon : poussins, pintadeaux, lapins, aliments pour volailles, matières premières en gros, demi-gros et détail, machines de production d&#039;aliments. Prix du jour affichés.">
+            <link rel="canonical" href="/etoile-de-david-front/catalogue">
+    
+            <link rel="icon" href="/etoile-de-david-front/favicon.svg" type="image/svg+xml">
+        <link rel="icon" href="/etoile-de-david-front/images/favicon-32.png" type="image/png" sizes="32x32">
+        <link rel="apple-touch-icon" href="/etoile-de-david-front/images/apple-touch-icon.png">
+    
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Étoile de David">
+    <meta property="og:title" content="Catalogue : aliments, poussins, matières premières et machines — Étoile de David">
+    <meta property="og:description" content="Le catalogue d&#039;Étoile de David à Yopougon : poussins, pintadeaux, lapins, aliments pour volailles, matières premières en gros, demi-gros et détail, machines de production d&#039;aliments. Prix du jour affichés.">
+    <meta property="og:url" content="/etoile-de-david-front/catalogue">
+            <meta property="og:image" content="/etoile-de-david-front/images/partage-societe-etoile-de-david.jpg">
+                    <meta property="og:image:width" content="1200">
+            <meta property="og:image:height" content="630">
+            <meta property="og:image:alt" content="Façade de la boutique Société Étoile de David à Yopougon">
+                <meta name="twitter:card" content="summary_large_image">
+    
+            <script type="application/ld+json" nonce="ZlqbOay69NNkDRDY76xFxuXT">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"/etoile-de-david-front#entreprise","name":"Étoile de David","alternateName":"LE2D","slogan":"Votre partenaire pour un élevage moderne.","url":"/etoile-de-david-front","image":"/etoile-de-david-front/images/logo-le2d.png","telephone":"+225 05 76 44 99 33","contactPoint":[{"@type":"ContactPoint","telephone":"+225 05 76 44 99 33","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 07 15 82 54 52","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 27 23 58 78 32","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 27 24 42 05 33","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 05 76 92 40 03","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 07 78 48 25 07","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"}],"address":{"@type":"PostalAddress","streetAddress":"Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette","addressLocality":"Yopougon","addressCountry":"CI"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:30","closes":"18:30"}]}</script>
+            <script type="application/ld+json" nonce="ZlqbOay69NNkDRDY76xFxuXT">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"/etoile-de-david-front"},{"@type":"ListItem","position":2,"name":"Catalogue","item":"/etoile-de-david-front/catalogue"}]}</script>
+            <script type="application/ld+json" nonce="ZlqbOay69NNkDRDY76xFxuXT">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Poussins pondeuses","url":"/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-pondeuses"},{"@type":"ListItem","position":2,"name":"Poussins hybrides","url":"/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-hybrides"},{"@type":"ListItem","position":3,"name":"Pintadeaux","url":"/etoile-de-david-front/catalogue/poussins-et-pintadeaux/pintadeaux"},{"@type":"ListItem","position":4,"name":"Lapins","url":"/etoile-de-david-front/catalogue/lapins/lapins"},{"@type":"ListItem","position":5,"name":"Aliment pour pondeuses","url":"/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-pondeuses"},{"@type":"ListItem","position":6,"name":"Aliment pour poulets de chair","url":"/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-poulets-de-chair"}]}</script>
+    
+    
+    <script nonce="ZlqbOay69NNkDRDY76xFxuXT">document.documentElement.classList.add('js')</script>
+
+    <link rel="preload" href="/etoile-de-david-front/build/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="preload" as="style" href="/etoile-de-david-front/build/assets/public-iam4y7ej.css" nonce="ZlqbOay69NNkDRDY76xFxuXT" /><link rel="modulepreload" as="script" href="/etoile-de-david-front/build/assets/public-DUBtgcGW.js" nonce="ZlqbOay69NNkDRDY76xFxuXT" /><link rel="modulepreload" as="script" href="/etoile-de-david-front/build/assets/preload-helper-odF-skvc.js" nonce="ZlqbOay69NNkDRDY76xFxuXT" /><link rel="stylesheet" href="/etoile-de-david-front/build/assets/public-iam4y7ej.css" nonce="ZlqbOay69NNkDRDY76xFxuXT" /><script type="module" src="/etoile-de-david-front/build/assets/public-DUBtgcGW.js" nonce="ZlqbOay69NNkDRDY76xFxuXT"></script>
+<script nonce="ZlqbOay69NNkDRDY76xFxuXT">
+     window.addEventListener('load', () => window.setTimeout(() => {
+        const makeLink = (asset) => {
+            const link = document.createElement('link')
+
+            Object.keys(asset).forEach((attribute) => {
+                link.setAttribute(attribute, asset[attribute])
+            })
+
+            return link
+        }
+
+        const loadNext = (assets, count) => window.setTimeout(() => {
+            if (count > assets.length) {
+                count = assets.length
+
+                if (count === 0) {
+                    return
+                }
+            }
+
+            const fragment = new DocumentFragment
+
+            while (count > 0) {
+                const link = makeLink(assets.shift())
+                fragment.append(link)
+                count--
+
+                if (assets.length) {
+                    link.onload = () => loadNext(assets, 1)
+                    link.onerror = () => loadNext(assets, 1)
+                }
+            }
+
+            document.head.append(fragment)
+        })
+
+        loadNext(JSON.parse('[{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/carousel-Xeb2zRtg.js\u0022,\u0022nonce\u0022:\u0022ZlqbOay69NNkDRDY76xFxuXT\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/forms-DhI_V38l.js\u0022,\u0022nonce\u0022:\u0022ZlqbOay69NNkDRDY76xFxuXT\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/video-Dtpiui0x.js\u0022,\u0022nonce\u0022:\u0022ZlqbOay69NNkDRDY76xFxuXT\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/lightbox-DuAtlOO-.js\u0022,\u0022nonce\u0022:\u0022ZlqbOay69NNkDRDY76xFxuXT\u0022,\u0022fetchpriority\u0022:\u0022low\u0022}]'), 3)
+    }))
+</script></head>
+<body>
+        <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <aside class="hidden bg-gold text-sm text-ink lg:block" aria-label="Coordonnées du magasin">
+    <div class="container-page flex min-h-10 items-center justify-between gap-6 whitespace-nowrap">
+        <p class="flex min-w-0 items-center gap-2"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+ <span class="truncate">Marché du km 17, Adiopodoumé, Yopougon</span></p>
+        <div class="flex shrink-0 items-center gap-6">
+            <p class="flex items-center gap-2"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+ Lun–Sam, 7 h 30 – 18 h 30</p>
+                            <a href="tel:+2250576449933" class="inline-flex min-h-11 items-center gap-2 font-bold text-ink hover:text-navy" data-track="phone"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+ +225 05 76 44 99 33</a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center gap-2 font-bold text-ink hover:text-navy" data-track="whatsapp"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ WhatsApp<span class="sr-only"> (nouvel onglet)</span></a>
+        </div>
+    </div>
+</aside>
+
+<header class="site-header">
+    <div class="container-page flex flex-wrap items-center justify-between gap-2 lg:flex-nowrap lg:gap-6">
+        <a href="/etoile-de-david-front" class="flex min-h-16 items-center gap-2.5 lg:min-h-20" aria-label="Étoile de David, accueil">
+            <svg class="h-10 w-10 shrink-0 lg:h-11 lg:w-11" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,5.5 L 63.28,28.5 L 89.84,28.5 L 76.56,51.5 L 89.84,74.5 L 63.28,74.5 L 50,97.5 L 36.72,74.5 L 10.16,74.5 L 23.44,51.5 L 10.16,28.5 L 36.72,28.5 Z M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z"/>
+    <path fill="#1F5FAE" fill-rule="evenodd" d="M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z"/>
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z M50,31.26 L 55.84,41.38 L 67.53,41.38 L 61.69,51.5 L 67.53,61.62 L 55.84,61.62 L 50,71.74 L 44.16,61.62 L 32.47,61.62 L 38.31,51.5 L 32.47,41.38 L 44.16,41.38 Z"/>
+</svg>
+            <span class="text-base font-black leading-none tracking-tight text-navy sm:text-lg xl:text-xl">Étoile de David</span>
+        </a>
+
+        <button type="button" class="menu-toggle btn btn-secondary btn-sm" data-menu-toggle aria-expanded="false" aria-controls="menu-principal">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            Menu
+        </button>
+
+        <nav id="menu-principal" data-menu-panel aria-label="Navigation principale" class="menu-panel basis-full pb-5 lg:flex lg:flex-1 lg:basis-auto lg:items-center lg:justify-between lg:pb-0">
+            <ul class="lg:flex lg:items-center lg:gap-1">
+                                    <li>
+                                                    <a href="/etoile-de-david-front"  class="nav-link">Accueil</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/a-propos"  class="nav-link">À propos</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/nos-activites"  class="nav-link">Nos activités</a>
+                                            </li>
+                                    <li>
+                                                    
+                            <div class="nav-split">
+                                <a href="/etoile-de-david-front/catalogue"  aria-current="page"  class="nav-link nav-split-main ">Catalogue</a>
+                                <details class="nav-dd" data-nav-dd>
+                                    <summary class="nav-link nav-split-caret" aria-label="Afficher les catégories du catalogue">
+                                        <svg class="nav-caret h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="nav-dd-panel">
+                                        <a href="/etoile-de-david-front/catalogue"  aria-current="page" >Tous les produits</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" >Poussins et pintadeaux</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/lapins" >Lapins</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles" >Aliments pour volailles</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/matieres-premieres" >Matières premières</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" >Machines de production d&#039;aliments</a>
+                                                                            </div>
+                                </details>
+                            </div>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/galerie"  class="nav-link">Galerie</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/contact"  class="nav-link">Contact</a>
+                                            </li>
+                            </ul>
+
+            <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:mt-0 lg:block">
+                <a href="/etoile-de-david-front/contact#devis" class="btn btn-blue btn-sm w-full lg:w-auto" data-track="devis">Demander un devis</a>
+                                    <a href="tel:+2250576449933" class="btn btn-secondary btn-sm w-full lg:hidden" data-track="phone"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+ Appeler</a>
+                            </div>
+        </nav>
+    </div>
+</header>
+
+    
+    <script nonce="ZlqbOay69NNkDRDY76xFxuXT">
+        (function () {
+            var toggle = document.querySelector('[data-menu-toggle]');
+            var panel = document.querySelector('[data-menu-panel]');
+            if (!toggle || !panel) return;
+            function setOpen(open) {
+                toggle.setAttribute('aria-expanded', String(open));
+                if (open) panel.setAttribute('data-open', ''); else panel.removeAttribute('data-open');
+            }
+            toggle.addEventListener('click', function () { setOpen(toggle.getAttribute('aria-expanded') !== 'true'); });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); }
+            });
+            document.addEventListener('click', function (e) {
+                if (!panel.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+            });
+        })();
+    </script>
+
+    <main id="contenu" tabindex="-1" class="focus:outline-none">
+        <div class="page-head">
+    <div class="container-page relative py-8 md:py-12">
+        <nav aria-label="Fil d'Ariane" class="text-sm text-ink-soft">
+    <ol class="flex flex-wrap items-center gap-x-2">
+                    <li class="flex items-center gap-2">
+                                    <a href="/etoile-de-david-front" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Accueil</a>
+                    <span aria-hidden="true">/</span>
+                            </li>
+                    <li class="flex items-center gap-2">
+                                    <span aria-current="page" class="font-semibold text-ink">Catalogue</span>
+                            </li>
+            </ol>
+</nav>
+                <h1 class="h-page mt-2">Catalogue</h1>
+        <p class="lede mt-3">Poussins, aliments, matières premières et machines. Prix du jour affichés, commande par WhatsApp.</p>    </div>
+</div>
+
+    <section class="catalogue-toolbar" aria-label="Rechercher et filtrer">
+    <div class="container-page">
+        <div class="catalogue-bar">
+            <form action="/etoile-de-david-front/catalogue" method="get" role="search" class="catalogue-search">
+                <label for="recherche" class="sr-only">Rechercher un produit</label>
+                <svg class="catalogue-search-icon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="recherche" type="search" name="q" value="" maxlength="100" autocomplete="off" class="field catalogue-search-input" placeholder="Rechercher un produit : maïs, poussins, machine…">
+                <button type="submit" class="btn btn-primary shrink-0">Rechercher</button>
+            </form>
+
+            
+            <form action="/etoile-de-david-front/catalogue" method="get" class="catalogue-cats" data-category-nav>
+                <label for="categorie" class="font-black text-navy">Catégorie</label>
+                <select id="categorie" class="field" data-category-select>
+                    <option value="/etoile-de-david-front/catalogue" selected>Toutes les catégories</option>
+                                            <option value="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" >Poussins et pintadeaux</option>
+                                            <option value="/etoile-de-david-front/catalogue/lapins" >Lapins</option>
+                                            <option value="/etoile-de-david-front/catalogue/aliments-pour-volailles" >Aliments pour volailles</option>
+                                            <option value="/etoile-de-david-front/catalogue/matieres-premieres" >Matières premières</option>
+                                            <option value="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" >Machines de production d&#039;aliments</option>
+                                    </select>
+                <noscript>
+                    <ul class="flex flex-wrap gap-2">
+                        <li><a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" class="chip">Poussins et pintadeaux</a></li><li><a href="/etoile-de-david-front/catalogue/lapins" class="chip">Lapins</a></li><li><a href="/etoile-de-david-front/catalogue/aliments-pour-volailles" class="chip">Aliments pour volailles</a></li><li><a href="/etoile-de-david-front/catalogue/matieres-premieres" class="chip">Matières premières</a></li><li><a href="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" class="chip">Machines de production d&#039;aliments</a></li>                    </ul>
+                </noscript>
+            </form>
+        </div>
+    </div>
+</section>
+
+    
+    <div class="container-page mt-8">
+        <details class="price-details" data-price-details>
+            <summary>
+                <span class="flex items-center gap-3"><svg class="h-5 w-5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+<span class="font-black text-navy">Voir le tableau des prix du jour</span></span>
+                <span class="text-sm text-ink-soft">Mis à jour le 14 novembre 2026</span>                <svg class="price-details-caret h-5 w-5 text-royal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="price-details-body">
+                <section id="prix-du-jour" aria-labelledby="prix-du-jour-titre" class="scroll-mt-24">
+        <h2 id="prix-du-jour-titre" class="h-section">Prix du jour</h2>
+        <p class="lede mt-3">
+                            <strong class="font-semibold text-navy">Mis à jour le 14 novembre 2026.</strong>
+                        Prix indicatifs, susceptibles de varier. Contactez-nous pour confirmer.
+        </p>
+
+        <div class="price-table-wrap mt-6">
+            <table class="price-table w-full" role="table">
+                <caption class="sr-only">Prix du jour par niveau : détail, demi-gros, gros et prix port (à partir de 40 tonnes)</caption>
+                <thead role="rowgroup">
+                    <tr role="row">
+                        <th scope="col" role="columnheader">Produit</th>
+                        <th scope="col" role="columnheader">Détail</th>
+                        <th scope="col" role="columnheader">Demi-gros</th>
+                        <th scope="col" role="columnheader">Gros</th>
+                        <th scope="col" role="columnheader">Prix port <span class="block text-xs font-normal">dès 40 tonnes</span></th>                    </tr>
+                </thead>
+                <tbody role="rowgroup">
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-pondeuses" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Poussins pondeuses</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">900 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 10 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">850 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 50 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">800 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 100 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="text-ink-soft" aria-label="Pas de prix port">—</span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-hybrides" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Poussins hybrides</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">800 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 10 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">750 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 50 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">700 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 100 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="text-ink-soft" aria-label="Pas de prix port">—</span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/pintadeaux" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Pintadeaux</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">1 200 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 10 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">1 100 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 50 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">1 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 100 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="text-ink-soft" aria-label="Pas de prix port">—</span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/lapins/lapins" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Lapins</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">5 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 1 pièce</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">4 500 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 5 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">4 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ pièce</span>                                                <span class="block text-sm text-ink-soft">dès 10 pièces</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="text-ink-soft" aria-label="Pas de prix port">—</span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-pondeuses" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Aliment pour pondeuses</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">400 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 5 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">9 500 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">18 500 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 2 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">345 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-poulets-de-chair" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Aliment pour poulets de chair</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">420 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 5 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">9 800 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">19 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 2 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">355 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-hybrides" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Aliment pour hybrides</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">410 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 5 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">9 600 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">18 700 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 2 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">350 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-pintades" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Aliment pour pintades</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">430 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 5 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">10 200 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">19 800 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 2 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">370 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/gma" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">GMA</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">350 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 5 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">8 300 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">16 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 2 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">300 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/soja" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Soja</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">450 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">10 800 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">21 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 5 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">390 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/coquillage-ou-calcium" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Coquillage ou calcium</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">120 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">2 800 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">100 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">100 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/palmiste" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Palmiste</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">150 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">3 500 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">125 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">125 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/sel" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Sel</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">200 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">4 600 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">8 800 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 5 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">165 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/son-de-mais" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Son de maïs</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">180 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">4 200 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">150 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 10 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">150 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/farine-basse-de-riz" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Farine basse de riz</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">190 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">4 400 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">160 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">160 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/mais-local" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Maïs local</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">250 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">5 900 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">215 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 50 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">215 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/huile-rouge" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Huile rouge</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">1 200 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ litre</span>                                                <span class="block text-sm text-ink-soft">dès 5 litres</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">11 500 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-bidon (10 L)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-bidon (10 L)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">22 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ bidon (20 L)</span>                                                <span class="block text-sm text-ink-soft">dès 2 bidons (20 L)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="text-ink-soft" aria-label="Pas de prix port">—</span>
+                                                                            </td>
+                                                                                    </tr>
+                                            <tr role="row">
+                            <th scope="row" role="rowheader">
+                                <a href="/etoile-de-david-front/catalogue/matieres-premieres/son-de-ble" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Son de blé</a>
+                            </th>
+                                                                                                <td role="cell" data-label="Détail">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">150 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ kg</span>                                                <span class="block text-sm text-ink-soft">dès 10 kg</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Demi-gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">3 500 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ demi-sac (25 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 1 demi-sac (25 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Gros">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">6 600 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ sac (50 kg)</span>                                                <span class="block text-sm text-ink-soft">dès 5 sacs (50 kg)</span>                                            </span>
+                                                                            </td>
+                                                                    <td role="cell" data-label="Prix port">
+                                                                                    <span class="block text-right md:text-left">
+                                                <span class="price text-navy">125 000 FCFA</span>
+                                                <span class="text-sm text-ink-soft">/ tonne</span>                                                <span class="block text-sm text-ink-soft">dès 40 tonnes</span>                                            </span>
+                                                                            </td>
+                                                                                    </tr>
+                                    </tbody>
+            </table>
+        </div>
+
+            </section>
+            </div>
+        </details>
+    </div>
+
+<section aria-labelledby="produits-titre" class="section !pt-8">
+    <div class="container-page">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+            <h2 id="produits-titre" class="h-section">
+                Tous nos produits
+            </h2>
+            <p class="text-ink-soft">20 produits</p>        </div>
+
+                    <ul class="product-grid mt-6">
+                                    <li><article class="card card-link product-card group">
+    <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-pondeuses" tabindex="-1" aria-hidden="true" class="product-card-media">
+                    <img src="/etoile-de-david-front/uploads/produits/d1716771a262798a0c9e8a4bb764aa13-480.webp" srcset="/etoile-de-david-front/uploads/produits/d1716771a262798a0c9e8a4bb764aa13-480.webp 480w, /etoile-de-david-front/uploads/produits/d1716771a262798a0c9e8a4bb764aa13-960.webp 960w, /etoile-de-david-front/uploads/produits/d1716771a262798a0c9e8a4bb764aa13.webp 1200w" sizes="(min-width: 80rem) 20rem, (min-width: 40rem) 33vw, 100vw"
+                 alt="" loading="lazy">
+                <span class="badge badge-ok product-card-badge">Disponible</span>
+    </a>
+    <div class="flex min-w-0 flex-1 flex-col p-4">
+        <p class="eyebrow !tracking-[0.1em]">Poussins et pintadeaux</p>
+        <h3 class="product-card-title h-block mt-1"><a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-pondeuses" class="after:absolute after:inset-0 after:content-[''] group-hover:text-royal">Poussins pondeuses</a></h3>
+                    <p class="product-card-desc mt-1.5 text-[0.9375rem] leading-snug text-ink-soft">Poussins destinés à devenir des poules pondeuses.</p>
+        
+                <div class="mt-3">
+                            <dl class="price-tiers">
+                                            <div class="price-tier ">
+                            <dt>Détail</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">900 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Demi-gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">850 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">800 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                    </dl>
+                    </div>
+        
+        <div class="relative z-10 mt-auto grid grid-cols-2 gap-2 pt-4">
+            <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-pondeuses" class="btn btn-blue btn-sm !px-3">Voir le produit<span class="sr-only"> : Poussins pondeuses</span></a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20commander%20%3A%0A%E2%80%A2%20Produit%20%3A%20Poussins%20pondeuses%0A%E2%80%A2%20Prix%20d%C3%A9tail%20affich%C3%A9%20%3A%20900%20FCFA%20%2F%20pi%C3%A8ce%0A%E2%80%A2%20Quantit%C3%A9%20souhait%C3%A9e%20%3A%20%E2%80%A6%0A%E2%80%A2%20Lien%20%3A%20http%3A%2F%2F127.0.0.1%3A8765%2Fcatalogue%2Fpoussins-et-pintadeaux%2Fpoussins-pondeuses" class="btn btn-whatsapp btn-sm !px-3" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Commander<span class="sr-only"> sur WhatsApp (nouvel onglet) : Poussins pondeuses</span></a>
+                    </div>
+    </div>
+</article>
+</li>
+                                    <li><article class="card card-link product-card group">
+    <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-hybrides" tabindex="-1" aria-hidden="true" class="product-card-media">
+                    <img src="/etoile-de-david-front/uploads/produits/e0184d8a64d66ed66480f46cee77c961-480.webp" srcset="/etoile-de-david-front/uploads/produits/e0184d8a64d66ed66480f46cee77c961-480.webp 480w, /etoile-de-david-front/uploads/produits/e0184d8a64d66ed66480f46cee77c961-960.webp 960w, /etoile-de-david-front/uploads/produits/e0184d8a64d66ed66480f46cee77c961.webp 1200w" sizes="(min-width: 80rem) 20rem, (min-width: 40rem) 33vw, 100vw"
+                 alt="" loading="lazy">
+                <span class="badge badge-ok product-card-badge">Disponible</span>
+    </a>
+    <div class="flex min-w-0 flex-1 flex-col p-4">
+        <p class="eyebrow !tracking-[0.1em]">Poussins et pintadeaux</p>
+        <h3 class="product-card-title h-block mt-1"><a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-hybrides" class="after:absolute after:inset-0 after:content-[''] group-hover:text-royal">Poussins hybrides</a></h3>
+                    <p class="product-card-desc mt-1.5 text-[0.9375rem] leading-snug text-ink-soft">Poussins hybrides pour l&#039;élevage.</p>
+        
+                <div class="mt-3">
+                            <dl class="price-tiers">
+                                            <div class="price-tier ">
+                            <dt>Détail</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">800 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Demi-gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">750 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">700 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                    </dl>
+                    </div>
+        
+        <div class="relative z-10 mt-auto grid grid-cols-2 gap-2 pt-4">
+            <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/poussins-hybrides" class="btn btn-blue btn-sm !px-3">Voir le produit<span class="sr-only"> : Poussins hybrides</span></a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20commander%20%3A%0A%E2%80%A2%20Produit%20%3A%20Poussins%20hybrides%0A%E2%80%A2%20Prix%20d%C3%A9tail%20affich%C3%A9%20%3A%20800%20FCFA%20%2F%20pi%C3%A8ce%0A%E2%80%A2%20Quantit%C3%A9%20souhait%C3%A9e%20%3A%20%E2%80%A6%0A%E2%80%A2%20Lien%20%3A%20http%3A%2F%2F127.0.0.1%3A8765%2Fcatalogue%2Fpoussins-et-pintadeaux%2Fpoussins-hybrides" class="btn btn-whatsapp btn-sm !px-3" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Commander<span class="sr-only"> sur WhatsApp (nouvel onglet) : Poussins hybrides</span></a>
+                    </div>
+    </div>
+</article>
+</li>
+                                    <li><article class="card card-link product-card group">
+    <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/pintadeaux" tabindex="-1" aria-hidden="true" class="product-card-media">
+                    <img src="/etoile-de-david-front/uploads/produits/6d8f427bb3c8be676f293d878d893374-480.webp" srcset="/etoile-de-david-front/uploads/produits/6d8f427bb3c8be676f293d878d893374-480.webp 480w, /etoile-de-david-front/uploads/produits/6d8f427bb3c8be676f293d878d893374-960.webp 960w, /etoile-de-david-front/uploads/produits/6d8f427bb3c8be676f293d878d893374.webp 1200w" sizes="(min-width: 80rem) 20rem, (min-width: 40rem) 33vw, 100vw"
+                 alt="" loading="lazy">
+                <span class="badge badge-ok product-card-badge">Disponible</span>
+    </a>
+    <div class="flex min-w-0 flex-1 flex-col p-4">
+        <p class="eyebrow !tracking-[0.1em]">Poussins et pintadeaux</p>
+        <h3 class="product-card-title h-block mt-1"><a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/pintadeaux" class="after:absolute after:inset-0 after:content-[''] group-hover:text-royal">Pintadeaux</a></h3>
+                    <p class="product-card-desc mt-1.5 text-[0.9375rem] leading-snug text-ink-soft">Pintadeaux pour l&#039;élevage de pintades.</p>
+        
+                <div class="mt-3">
+                            <dl class="price-tiers">
+                                            <div class="price-tier ">
+                            <dt>Détail</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">1 200 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Demi-gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">1 100 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">1 000 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                    </dl>
+                    </div>
+        
+        <div class="relative z-10 mt-auto grid grid-cols-2 gap-2 pt-4">
+            <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux/pintadeaux" class="btn btn-blue btn-sm !px-3">Voir le produit<span class="sr-only"> : Pintadeaux</span></a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20commander%20%3A%0A%E2%80%A2%20Produit%20%3A%20Pintadeaux%0A%E2%80%A2%20Prix%20d%C3%A9tail%20affich%C3%A9%20%3A%201%20200%20FCFA%20%2F%20pi%C3%A8ce%0A%E2%80%A2%20Quantit%C3%A9%20souhait%C3%A9e%20%3A%20%E2%80%A6%0A%E2%80%A2%20Lien%20%3A%20http%3A%2F%2F127.0.0.1%3A8765%2Fcatalogue%2Fpoussins-et-pintadeaux%2Fpintadeaux" class="btn btn-whatsapp btn-sm !px-3" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Commander<span class="sr-only"> sur WhatsApp (nouvel onglet) : Pintadeaux</span></a>
+                    </div>
+    </div>
+</article>
+</li>
+                                    <li><article class="card card-link product-card group">
+    <a href="/etoile-de-david-front/catalogue/lapins/lapins" tabindex="-1" aria-hidden="true" class="product-card-media">
+                    <img src="/etoile-de-david-front/uploads/produits/53239248159664b707088c7042c8cac2-480.webp" srcset="/etoile-de-david-front/uploads/produits/53239248159664b707088c7042c8cac2-480.webp 480w, /etoile-de-david-front/uploads/produits/53239248159664b707088c7042c8cac2-960.webp 960w, /etoile-de-david-front/uploads/produits/53239248159664b707088c7042c8cac2.webp 1200w" sizes="(min-width: 80rem) 20rem, (min-width: 40rem) 33vw, 100vw"
+                 alt="" loading="lazy">
+                <span class="badge badge-ok product-card-badge">Disponible</span>
+    </a>
+    <div class="flex min-w-0 flex-1 flex-col p-4">
+        <p class="eyebrow !tracking-[0.1em]">Lapins</p>
+        <h3 class="product-card-title h-block mt-1"><a href="/etoile-de-david-front/catalogue/lapins/lapins" class="after:absolute after:inset-0 after:content-[''] group-hover:text-royal">Lapins</a></h3>
+                    <p class="product-card-desc mt-1.5 text-[0.9375rem] leading-snug text-ink-soft">Lapins pour l&#039;élevage.</p>
+        
+                <div class="mt-3">
+                            <dl class="price-tiers">
+                                            <div class="price-tier ">
+                            <dt>Détail</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">5 000 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Demi-gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">4 500 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">4 000 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ pièce</span>                                                            </dd>
+                        </div>
+                                    </dl>
+                    </div>
+        
+        <div class="relative z-10 mt-auto grid grid-cols-2 gap-2 pt-4">
+            <a href="/etoile-de-david-front/catalogue/lapins/lapins" class="btn btn-blue btn-sm !px-3">Voir le produit<span class="sr-only"> : Lapins</span></a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20commander%20%3A%0A%E2%80%A2%20Produit%20%3A%20Lapins%0A%E2%80%A2%20Prix%20d%C3%A9tail%20affich%C3%A9%20%3A%205%20000%20FCFA%20%2F%20pi%C3%A8ce%0A%E2%80%A2%20Quantit%C3%A9%20souhait%C3%A9e%20%3A%20%E2%80%A6%0A%E2%80%A2%20Lien%20%3A%20http%3A%2F%2F127.0.0.1%3A8765%2Fcatalogue%2Flapins%2Flapins" class="btn btn-whatsapp btn-sm !px-3" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Commander<span class="sr-only"> sur WhatsApp (nouvel onglet) : Lapins</span></a>
+                    </div>
+    </div>
+</article>
+</li>
+                                    <li><article class="card card-link product-card group">
+    <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-pondeuses" tabindex="-1" aria-hidden="true" class="product-card-media">
+                    <img src="/etoile-de-david-front/uploads/produits/ae13268b3e4dc1d93b633e342eb27e7b-480.webp" srcset="/etoile-de-david-front/uploads/produits/ae13268b3e4dc1d93b633e342eb27e7b-480.webp 480w, /etoile-de-david-front/uploads/produits/ae13268b3e4dc1d93b633e342eb27e7b-960.webp 960w, /etoile-de-david-front/uploads/produits/ae13268b3e4dc1d93b633e342eb27e7b.webp 1200w" sizes="(min-width: 80rem) 20rem, (min-width: 40rem) 33vw, 100vw"
+                 alt="" loading="lazy">
+                <span class="badge badge-ok product-card-badge">Disponible</span>
+    </a>
+    <div class="flex min-w-0 flex-1 flex-col p-4">
+        <p class="eyebrow !tracking-[0.1em]">Aliments pour volailles</p>
+        <h3 class="product-card-title h-block mt-1"><a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-pondeuses" class="after:absolute after:inset-0 after:content-[''] group-hover:text-royal">Aliment pour pondeuses</a></h3>
+                    <p class="product-card-desc mt-1.5 text-[0.9375rem] leading-snug text-ink-soft">Aliment pour poules pondeuses.</p>
+        
+                <div class="mt-3">
+                            <dl class="price-tiers">
+                                            <div class="price-tier ">
+                            <dt>Détail</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">400 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ kg</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Demi-gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">9 500 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ demi-sac (25 kg)</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">18 500 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ sac (50 kg)</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier price-tier-port">
+                            <dt>Prix port</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">345 000 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ tonne</span>                                                            </dd>
+                        </div>
+                                    </dl>
+                    </div>
+        
+        <div class="relative z-10 mt-auto grid grid-cols-2 gap-2 pt-4">
+            <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-pondeuses" class="btn btn-blue btn-sm !px-3">Voir le produit<span class="sr-only"> : Aliment pour pondeuses</span></a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20commander%20%3A%0A%E2%80%A2%20Produit%20%3A%20Aliment%20pour%20pondeuses%0A%E2%80%A2%20Prix%20d%C3%A9tail%20affich%C3%A9%20%3A%20400%20FCFA%20%2F%20kg%0A%E2%80%A2%20Quantit%C3%A9%20souhait%C3%A9e%20%3A%20%E2%80%A6%0A%E2%80%A2%20Lien%20%3A%20http%3A%2F%2F127.0.0.1%3A8765%2Fcatalogue%2Faliments-pour-volailles%2Faliment-pour-pondeuses" class="btn btn-whatsapp btn-sm !px-3" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Commander<span class="sr-only"> sur WhatsApp (nouvel onglet) : Aliment pour pondeuses</span></a>
+                    </div>
+    </div>
+</article>
+</li>
+                                    <li><article class="card card-link product-card group">
+    <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-poulets-de-chair" tabindex="-1" aria-hidden="true" class="product-card-media">
+                    <img src="/etoile-de-david-front/uploads/produits/1e9c30386d49ae9953d3083522c8e4e6-480.webp" srcset="/etoile-de-david-front/uploads/produits/1e9c30386d49ae9953d3083522c8e4e6-480.webp 480w, /etoile-de-david-front/uploads/produits/1e9c30386d49ae9953d3083522c8e4e6-960.webp 960w, /etoile-de-david-front/uploads/produits/1e9c30386d49ae9953d3083522c8e4e6.webp 1200w" sizes="(min-width: 80rem) 20rem, (min-width: 40rem) 33vw, 100vw"
+                 alt="" loading="lazy">
+                <span class="badge badge-ok product-card-badge">Disponible</span>
+    </a>
+    <div class="flex min-w-0 flex-1 flex-col p-4">
+        <p class="eyebrow !tracking-[0.1em]">Aliments pour volailles</p>
+        <h3 class="product-card-title h-block mt-1"><a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-poulets-de-chair" class="after:absolute after:inset-0 after:content-[''] group-hover:text-royal">Aliment pour poulets de chair</a></h3>
+                    <p class="product-card-desc mt-1.5 text-[0.9375rem] leading-snug text-ink-soft">Aliment pour poulets de chair.</p>
+        
+                <div class="mt-3">
+                            <dl class="price-tiers">
+                                            <div class="price-tier ">
+                            <dt>Détail</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">420 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ kg</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Demi-gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">9 800 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ demi-sac (25 kg)</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier ">
+                            <dt>Gros</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">19 000 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ sac (50 kg)</span>                                                            </dd>
+                        </div>
+                                            <div class="price-tier price-tier-port">
+                            <dt>Prix port</dt>
+                            <dd>
+                                                                    <span class="price text-[0.9375rem]">355 000 FCFA</span>
+                                    <span class="block text-[0.6875rem] text-ink-soft">/ tonne</span>                                                            </dd>
+                        </div>
+                                    </dl>
+                    </div>
+        
+        <div class="relative z-10 mt-auto grid grid-cols-2 gap-2 pt-4">
+            <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles/aliment-pour-poulets-de-chair" class="btn btn-blue btn-sm !px-3">Voir le produit<span class="sr-only"> : Aliment pour poulets de chair</span></a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20commander%20%3A%0A%E2%80%A2%20Produit%20%3A%20Aliment%20pour%20poulets%20de%20chair%0A%E2%80%A2%20Prix%20d%C3%A9tail%20affich%C3%A9%20%3A%20420%20FCFA%20%2F%20kg%0A%E2%80%A2%20Quantit%C3%A9%20souhait%C3%A9e%20%3A%20%E2%80%A6%0A%E2%80%A2%20Lien%20%3A%20http%3A%2F%2F127.0.0.1%3A8765%2Fcatalogue%2Faliments-pour-volailles%2Faliment-pour-poulets-de-chair" class="btn btn-whatsapp btn-sm !px-3" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Commander<span class="sr-only"> sur WhatsApp (nouvel onglet) : Aliment pour poulets de chair</span></a>
+                    </div>
+    </div>
+</article>
+</li>
+                            </ul>
+
+            <nav role="navigation" aria-label="Pagination" class="mt-10">
+        <ul class="pager">
+            <li>
+                                    <span class="pager-btn" aria-disabled="true"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg>
+ Précédent</span>
+                            </li>
+                                            <li class="max-sm:hidden">
+                                            <span class="pager-btn" aria-current="page"><span class="sr-only">Page </span>1</span>
+                                    </li>
+                                            <li class="max-sm:hidden">
+                                            <a href="/etoile-de-david-front/catalogue?page=2" class="pager-btn"><span class="sr-only">Page </span>2</a>
+                                    </li>
+                                                <li aria-hidden="true" class="px-1 text-ink-soft">…</li>
+                                <li class="max-sm:hidden">
+                                            <a href="/etoile-de-david-front/catalogue?page=4" class="pager-btn"><span class="sr-only">Page </span>4</a>
+                                    </li>
+                        <li>
+                                    <a href="/etoile-de-david-front/catalogue?page=2" rel="next" class="pager-btn">Suivant <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+                            </li>
+        </ul>
+        <p class="mt-3 text-center text-sm text-ink-soft">Page 1 sur 4 · 20 éléments</p>
+    </nav>
+
+            </div>
+</section>
+    </main>
+
+    <footer class="on-navy relative overflow-hidden bg-deep pb-24 pt-14 text-on-navy-soft md:pb-12 md:pt-16">
+
+    <div class="container-page relative grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr] lg:gap-12">
+        <div>
+            <p class="flex items-center gap-2.5 text-xl font-black tracking-tight text-white">
+                <svg class="h-10 w-10 shrink-0" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,5.5 L 63.28,28.5 L 89.84,28.5 L 76.56,51.5 L 89.84,74.5 L 63.28,74.5 L 50,97.5 L 36.72,74.5 L 10.16,74.5 L 23.44,51.5 L 10.16,28.5 L 36.72,28.5 Z M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z"/>
+    <path fill="#FAF7F0" fill-rule="evenodd" d="M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z"/>
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z M50,31.26 L 55.84,41.38 L 67.53,41.38 L 61.69,51.5 L 67.53,61.62 L 55.84,61.62 L 50,71.74 L 44.16,61.62 L 32.47,61.62 L 38.31,51.5 L 32.47,41.38 L 44.16,41.38 Z"/>
+</svg>
+                Étoile de David
+            </p>
+            <p class="mt-3 max-w-xs">Votre partenaire pour un élevage moderne.</p>
+            <address class="mt-5 space-y-3 not-italic">
+                <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+<span>Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette, Yopougon</span></p>
+                <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+<span>Lundi au samedi, 7 h 30 – 18 h 30 (fermé le dimanche)</span></p>
+            </address>
+        </div>
+
+        <nav aria-label="Catalogue">
+            <h2 class="eyebrow">Catalogue</h2>
+            <ul class="mt-2">
+                <li><a href="/etoile-de-david-front/catalogue" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Tous les produits</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Poussins et pintadeaux</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/lapins" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Lapins</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/aliments-pour-volailles" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Aliments pour volailles</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/matieres-premieres" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Matières premières</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Machines de production d&#039;aliments</a></li>
+                            </ul>
+        </nav>
+
+        <nav aria-label="Pages du site">
+            <h2 class="eyebrow">Le site</h2>
+            <ul class="mt-2">
+                                    <li><a href="/etoile-de-david-front" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Accueil</a></li>
+                                    <li><a href="/etoile-de-david-front/a-propos" class="inline-flex min-h-11 items-center hover:text-white hover:underline">À propos</a></li>
+                                    <li><a href="/etoile-de-david-front/nos-activites" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Nos activités</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Catalogue</a></li>
+                                    <li><a href="/etoile-de-david-front/galerie" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Galerie</a></li>
+                                    <li><a href="/etoile-de-david-front/contact" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Contact</a></li>
+                            </ul>
+        </nav>
+
+        <div>
+            <h2 class="eyebrow">Nous joindre</h2>
+            <p class="mt-3">Pour commander ou demander un prix, appelez-nous ou écrivez-nous :</p>
+            <ul class="mt-2">
+                                    <li>
+                        <a href="tel:+2250576449933" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 05 76 44 99 33</a>
+                        <span class="ml-2 text-sm">principal</span>                    </li>
+                                    <li>
+                        <a href="tel:+2250715825452" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 07 15 82 54 52</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2252723587832" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 27 23 58 78 32</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2252724420533" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 27 24 42 05 33</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2250576924003" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 05 76 92 40 03</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2250778482507" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 07 78 48 25 07</a>
+                                            </li>
+                            </ul>
+            <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations." class="btn btn-whatsapp mt-4" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Écrire sur WhatsApp <span class="sr-only">(nouvel onglet)</span></a>
+        </div>
+    </div>
+
+        <div class="container-page relative mt-10">
+                    <p class="mb-4 text-sm">Étoile de David (LE2D) : SARL ivoirienne · au capital de 1 000 000 FCFA · RCCM CI-ABJ-03-2025-B13-02241 · NCC 2500799 M.</p>
+                <div class="flex flex-col gap-x-8 gap-y-1 border-t border-navy-line pt-6 text-sm md:flex-row md:flex-wrap md:items-center">
+            <p>© 2026 Étoile de David</p>
+            <ul class="flex flex-col md:flex-row md:flex-wrap md:gap-x-6">
+                                    <li><a href="/etoile-de-david-front/mentions-legales" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Mentions légales</a></li>
+                                    <li><a href="/etoile-de-david-front/politique-de-confidentialite" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Politique de confidentialité</a></li>
+                                    <li><a href="/etoile-de-david-front/gerer-les-cookies" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Gérer les cookies</a></li>
+                            </ul>
+            <p class="md:ml-auto">Conçu par <a href="https://www.soumahibrahim.com" target="_blank" rel="noopener" class="inline-flex min-h-11 items-center font-bold text-white underline underline-offset-2 hover:no-underline">Soumah Ibrahim Michot<span class="sr-only"> (nouvel onglet)</span></a></p>
+        </div>
+    </div>
+</footer>
+    <div id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-banner-title" aria-describedby="cookie-banner-text" hidden data-cookie-banner>
+    <div class="container-page">
+        <h2 id="cookie-banner-title" class="h-block">Cookies</h2>
+        <p id="cookie-banner-text" class="mt-1 text-[0.9375rem] leading-snug text-ink-soft">Ce site utilise des cookies nécessaires à son fonctionnement. Avec votre accord, nous mesurons aussi les visites et affichons des vidéos ou des cartes externes. Vous pouvez changer votre choix à tout moment.</p>
+        <div class="cookie-custom" data-cookie-custom hidden>
+            <fieldset class="consent-choices" data-consent-choices>
+    <legend class="sr-only">Vos choix de cookies par catégorie</legend>
+    <div class="consent-row">
+        <div><p class="font-black text-navy">Nécessaires</p><p class="text-[0.9375rem] text-ink-soft">Mémorisation de votre choix et sécurité. Toujours actifs : le site ne fonctionne pas sans eux.</p></div>
+        <span class="consent-locked">Toujours actifs</span>
+    </div>
+            <label class="consent-row" for="banner-thirdparty">
+        <div><p class="font-black text-navy">Contenus tiers</p><p class="text-[0.9375rem] text-ink-soft">Vidéos YouTube et Facebook : chargées seulement quand vous cliquez dessus et acceptez.</p></div>
+        <input type="checkbox" id="banner-thirdparty" data-consent-category="thirdparty" class="consent-switch">
+    </label>
+</fieldset>
+            <button type="button" class="btn btn-blue btn-sm mt-3" data-consent-save>Enregistrer mes choix</button>
+        </div>
+        <div class="cookie-actions">
+            <button type="button" class="btn btn-blue btn-sm" data-consent-accept>Tout accepter</button>
+            <button type="button" class="btn btn-blue btn-sm" data-consent-refuse>Tout refuser</button>
+            <button type="button" class="btn btn-blue btn-sm" data-consent-customize aria-expanded="false">Personnaliser</button>
+            <a href="/etoile-de-david-front/gerer-les-cookies" class="inline-flex min-h-11 items-center font-bold text-royal underline underline-offset-2">En savoir plus</a>
+        </div>
+    </div>
+</div>
+    
+    <script type="application/json" id="consent-config" nonce="ZlqbOay69NNkDRDY76xFxuXT">{"ga4":null,"pixel":null,"months":6}</script>
+    <aside aria-label="Discuter sur WhatsApp"><a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations."
+   target="_blank" rel="noopener noreferrer" data-track="whatsapp"
+   class="btn btn-whatsapp whatsapp-float fixed right-4 z-40 shadow-float">
+    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+    WhatsApp <span class="sr-only">(nouvel onglet)</span>
+</a>
+</aside>
+    <aside aria-label="Haut de la page">
+    <button type="button" class="to-top" data-to-top hidden aria-label="Remonter en haut de la page">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 15 6-6 6 6"/></svg>
+    </button>
+</aside>
+</body>
+</html>

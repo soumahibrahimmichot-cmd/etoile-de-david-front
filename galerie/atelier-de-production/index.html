@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta name="robots" content="noindex"><script>
+(function(){var B='/etoile-de-david-front';
+// adresses construites en JavaScript : on les replace sous le dossier du site
+function fix(u){return u&&u[0]==='/'&&u[1]!=='/'&&u!==B&&u.indexOf(B+'/')!==0?B+u:u;}
+function node(n){if(n.nodeType!==1)return;['src','poster'].forEach(function(k){var v=n.getAttribute(k),f=fix(v);if(v&&f!==v)n.setAttribute(k,f);});
+var s=n.getAttribute('srcset');if(s){var f=s.split(',').map(function(x){return fix(x.trim())}).join(', ');if(f!==s.trim())n.setAttribute('srcset',f);}
+var c=n.getAttribute('style');if(c&&c.indexOf('url(')>-1){var g=c.replace(/url\((["']?)(\/[^)"']*)/g,function(m,q,u){return 'url('+q+fix(u)});if(g!==c)n.setAttribute('style',g);}}
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='attributes')node(m.target);else m.addedNodes.forEach(function(n){node(n);if(n.querySelectorAll)n.querySelectorAll('[src],[srcset],[style],[poster]').forEach(node);});});})
+.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','srcset','style','poster']});
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||e.ctrlKey||e.metaKey)return;
+var h=a.getAttribute('href');if(!h||h[0]!=='/'||h[1]==='/')return;e.preventDefault();e.stopImmediatePropagation();
+location.href=(h===B||h.indexOf(B+'/')===0)?h:B+h;},true);
+addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();alert('Version de démonstration : ce formulaire n\u2019envoie rien.');},true);
+})();
+</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Atelier de production — Galerie — Étoile de David</title>
+    <meta name="description" content="Photos et vidéos d&#039;Étoile de David : élevage, poussins, machines de production d&#039;aliments et réalisations.">
+            <link rel="canonical" href="/etoile-de-david-front/galerie/atelier-de-production">
+    
+            <link rel="icon" href="/etoile-de-david-front/favicon.svg" type="image/svg+xml">
+        <link rel="icon" href="/etoile-de-david-front/images/favicon-32.png" type="image/png" sizes="32x32">
+        <link rel="apple-touch-icon" href="/etoile-de-david-front/images/apple-touch-icon.png">
+    
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Étoile de David">
+    <meta property="og:title" content="Atelier de production — Galerie — Étoile de David">
+    <meta property="og:description" content="Photos et vidéos d&#039;Étoile de David : élevage, poussins, machines de production d&#039;aliments et réalisations.">
+    <meta property="og:url" content="/etoile-de-david-front/galerie/atelier-de-production">
+            <meta property="og:image" content="/etoile-de-david-front/images/partage-societe-etoile-de-david.jpg">
+                    <meta property="og:image:width" content="1200">
+            <meta property="og:image:height" content="630">
+            <meta property="og:image:alt" content="Façade de la boutique Société Étoile de David à Yopougon">
+                <meta name="twitter:card" content="summary_large_image">
+    
+            <script type="application/ld+json" nonce="U1KEjCwrVL4HhBtfbabAFtxd">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"/etoile-de-david-front#entreprise","name":"Étoile de David","alternateName":"LE2D","slogan":"Votre partenaire pour un élevage moderne.","url":"/etoile-de-david-front","image":"/etoile-de-david-front/images/logo-le2d.png","telephone":"+225 05 76 44 99 33","contactPoint":[{"@type":"ContactPoint","telephone":"+225 05 76 44 99 33","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 07 15 82 54 52","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 27 23 58 78 32","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 27 24 42 05 33","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 05 76 92 40 03","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 07 78 48 25 07","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"}],"address":{"@type":"PostalAddress","streetAddress":"Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette","addressLocality":"Yopougon","addressCountry":"CI"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:30","closes":"18:30"}]}</script>
+            <script type="application/ld+json" nonce="U1KEjCwrVL4HhBtfbabAFtxd">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"/etoile-de-david-front"},{"@type":"ListItem","position":2,"name":"Galerie","item":"/etoile-de-david-front/galerie"},{"@type":"ListItem","position":3,"name":"Atelier de production","item":"/etoile-de-david-front/galerie/atelier-de-production"}]}</script>
+    
+    
+    <script nonce="U1KEjCwrVL4HhBtfbabAFtxd">document.documentElement.classList.add('js')</script>
+
+    <link rel="preload" href="/etoile-de-david-front/build/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="preload" as="style" href="/etoile-de-david-front/build/assets/public-iam4y7ej.css" nonce="U1KEjCwrVL4HhBtfbabAFtxd" /><link rel="modulepreload" as="script" href="/etoile-de-david-front/build/assets/public-DUBtgcGW.js" nonce="U1KEjCwrVL4HhBtfbabAFtxd" /><link rel="modulepreload" as="script" href="/etoile-de-david-front/build/assets/preload-helper-odF-skvc.js" nonce="U1KEjCwrVL4HhBtfbabAFtxd" /><link rel="stylesheet" href="/etoile-de-david-front/build/assets/public-iam4y7ej.css" nonce="U1KEjCwrVL4HhBtfbabAFtxd" /><script type="module" src="/etoile-de-david-front/build/assets/public-DUBtgcGW.js" nonce="U1KEjCwrVL4HhBtfbabAFtxd"></script>
+<script nonce="U1KEjCwrVL4HhBtfbabAFtxd">
+     window.addEventListener('load', () => window.setTimeout(() => {
+        const makeLink = (asset) => {
+            const link = document.createElement('link')
+
+            Object.keys(asset).forEach((attribute) => {
+                link.setAttribute(attribute, asset[attribute])
+            })
+
+            return link
+        }
+
+        const loadNext = (assets, count) => window.setTimeout(() => {
+            if (count > assets.length) {
+                count = assets.length
+
+                if (count === 0) {
+                    return
+                }
+            }
+
+            const fragment = new DocumentFragment
+
+            while (count > 0) {
+                const link = makeLink(assets.shift())
+                fragment.append(link)
+                count--
+
+                if (assets.length) {
+                    link.onload = () => loadNext(assets, 1)
+                    link.onerror = () => loadNext(assets, 1)
+                }
+            }
+
+            document.head.append(fragment)
+        })
+
+        loadNext(JSON.parse('[{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/carousel-Xeb2zRtg.js\u0022,\u0022nonce\u0022:\u0022U1KEjCwrVL4HhBtfbabAFtxd\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/forms-DhI_V38l.js\u0022,\u0022nonce\u0022:\u0022U1KEjCwrVL4HhBtfbabAFtxd\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/video-Dtpiui0x.js\u0022,\u0022nonce\u0022:\u0022U1KEjCwrVL4HhBtfbabAFtxd\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/lightbox-DuAtlOO-.js\u0022,\u0022nonce\u0022:\u0022U1KEjCwrVL4HhBtfbabAFtxd\u0022,\u0022fetchpriority\u0022:\u0022low\u0022}]'), 3)
+    }))
+</script></head>
+<body>
+        <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <aside class="hidden bg-gold text-sm text-ink lg:block" aria-label="Coordonnées du magasin">
+    <div class="container-page flex min-h-10 items-center justify-between gap-6 whitespace-nowrap">
+        <p class="flex min-w-0 items-center gap-2"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+ <span class="truncate">Marché du km 17, Adiopodoumé, Yopougon</span></p>
+        <div class="flex shrink-0 items-center gap-6">
+            <p class="flex items-center gap-2"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+ Lun–Sam, 7 h 30 – 18 h 30</p>
+                            <a href="tel:+2250576449933" class="inline-flex min-h-11 items-center gap-2 font-bold text-ink hover:text-navy" data-track="phone"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+ +225 05 76 44 99 33</a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center gap-2 font-bold text-ink hover:text-navy" data-track="whatsapp"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ WhatsApp<span class="sr-only"> (nouvel onglet)</span></a>
+        </div>
+    </div>
+</aside>
+
+<header class="site-header">
+    <div class="container-page flex flex-wrap items-center justify-between gap-2 lg:flex-nowrap lg:gap-6">
+        <a href="/etoile-de-david-front" class="flex min-h-16 items-center gap-2.5 lg:min-h-20" aria-label="Étoile de David, accueil">
+            <svg class="h-10 w-10 shrink-0 lg:h-11 lg:w-11" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,5.5 L 63.28,28.5 L 89.84,28.5 L 76.56,51.5 L 89.84,74.5 L 63.28,74.5 L 50,97.5 L 36.72,74.5 L 10.16,74.5 L 23.44,51.5 L 10.16,28.5 L 36.72,28.5 Z M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z"/>
+    <path fill="#1F5FAE" fill-rule="evenodd" d="M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z"/>
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z M50,31.26 L 55.84,41.38 L 67.53,41.38 L 61.69,51.5 L 67.53,61.62 L 55.84,61.62 L 50,71.74 L 44.16,61.62 L 32.47,61.62 L 38.31,51.5 L 32.47,41.38 L 44.16,41.38 Z"/>
+</svg>
+            <span class="text-base font-black leading-none tracking-tight text-navy sm:text-lg xl:text-xl">Étoile de David</span>
+        </a>
+
+        <button type="button" class="menu-toggle btn btn-secondary btn-sm" data-menu-toggle aria-expanded="false" aria-controls="menu-principal">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            Menu
+        </button>
+
+        <nav id="menu-principal" data-menu-panel aria-label="Navigation principale" class="menu-panel basis-full pb-5 lg:flex lg:flex-1 lg:basis-auto lg:items-center lg:justify-between lg:pb-0">
+            <ul class="lg:flex lg:items-center lg:gap-1">
+                                    <li>
+                                                    <a href="/etoile-de-david-front"  class="nav-link">Accueil</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/a-propos"  class="nav-link">À propos</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/nos-activites"  class="nav-link">Nos activités</a>
+                                            </li>
+                                    <li>
+                                                    
+                            <div class="nav-split">
+                                <a href="/etoile-de-david-front/catalogue"  class="nav-link nav-split-main ">Catalogue</a>
+                                <details class="nav-dd" data-nav-dd>
+                                    <summary class="nav-link nav-split-caret" aria-label="Afficher les catégories du catalogue">
+                                        <svg class="nav-caret h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="nav-dd-panel">
+                                        <a href="/etoile-de-david-front/catalogue" >Tous les produits</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" >Poussins et pintadeaux</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/lapins" >Lapins</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles" >Aliments pour volailles</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/matieres-premieres" >Matières premières</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" >Machines de production d&#039;aliments</a>
+                                                                            </div>
+                                </details>
+                            </div>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/galerie"  aria-current="page"  class="nav-link">Galerie</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/contact"  class="nav-link">Contact</a>
+                                            </li>
+                            </ul>
+
+            <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:mt-0 lg:block">
+                <a href="/etoile-de-david-front/contact#devis" class="btn btn-blue btn-sm w-full lg:w-auto" data-track="devis">Demander un devis</a>
+                                    <a href="tel:+2250576449933" class="btn btn-secondary btn-sm w-full lg:hidden" data-track="phone"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+ Appeler</a>
+                            </div>
+        </nav>
+    </div>
+</header>
+
+    
+    <script nonce="U1KEjCwrVL4HhBtfbabAFtxd">
+        (function () {
+            var toggle = document.querySelector('[data-menu-toggle]');
+            var panel = document.querySelector('[data-menu-panel]');
+            if (!toggle || !panel) return;
+            function setOpen(open) {
+                toggle.setAttribute('aria-expanded', String(open));
+                if (open) panel.setAttribute('data-open', ''); else panel.removeAttribute('data-open');
+            }
+            toggle.addEventListener('click', function () { setOpen(toggle.getAttribute('aria-expanded') !== 'true'); });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); }
+            });
+            document.addEventListener('click', function (e) {
+                if (!panel.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+            });
+        })();
+    </script>
+
+    <main id="contenu" tabindex="-1" class="focus:outline-none">
+        <div class="page-head">
+    <div class="container-page relative py-8 md:py-12">
+        <nav aria-label="Fil d'Ariane" class="text-sm text-ink-soft">
+    <ol class="flex flex-wrap items-center gap-x-2">
+                    <li class="flex items-center gap-2">
+                                    <a href="/etoile-de-david-front" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Accueil</a>
+                    <span aria-hidden="true">/</span>
+                            </li>
+                    <li class="flex items-center gap-2">
+                                    <a href="/etoile-de-david-front/galerie" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Galerie</a>
+                    <span aria-hidden="true">/</span>
+                            </li>
+                    <li class="flex items-center gap-2">
+                                    <span aria-current="page" class="font-semibold text-ink">Atelier de production</span>
+                            </li>
+            </ol>
+</nav>
+                <h1 class="h-page mt-2">Atelier de production</h1>
+            </div>
+</div>
+
+    <section class="section section-cream">
+        <div class="container-page">
+                            <nav aria-label="Catégories de la galerie">
+                    <ul class="flex flex-wrap gap-2">
+                        <li><a href="/etoile-de-david-front/galerie"  class="chip">Tout voir</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/machines"  class="chip">Machines</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/boutique-et-accueil"  class="chip">Boutique et accueil</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/atelier-de-production"  aria-current="page"  class="chip">Atelier de production</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/matieres-premieres"  class="chip">Matières premières</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/stock-et-additifs"  class="chip">Stock et additifs</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/direction-et-equipe"  class="chip">Direction et équipe</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/elevage"  class="chip">Élevage</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/poussins"  class="chip">Poussins</a></li>
+                                                    <li><a href="/etoile-de-david-front/galerie/realisations"  class="chip">Réalisations</a></li>
+                                            </ul>
+                </nav>
+            
+                            <ul class="mt-8 columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3">
+                                            <li class="break-inside-avoid"><figure class="gallery-card m-0 break-inside-avoid">
+            <a href="/etoile-de-david-front/uploads/galerie/9a5d463e98c5282df76e5ff9f94bcab2.webp" data-lightbox="galerie" data-caption="Atelier de production d&#039;aliments avec son mélangeur bleu" class="block overflow-hidden bg-sand ">
+            <img src="/etoile-de-david-front/uploads/galerie/9a5d463e98c5282df76e5ff9f94bcab2-480.webp"  srcset="/etoile-de-david-front/uploads/galerie/9a5d463e98c5282df76e5ff9f94bcab2-480.webp 480w, /etoile-de-david-front/uploads/galerie/9a5d463e98c5282df76e5ff9f94bcab2-960.webp 960w, /etoile-de-david-front/uploads/galerie/9a5d463e98c5282df76e5ff9f94bcab2.webp 1600w" sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"                   width="1600" height="1067"                  alt="Atelier de production d&#039;aliments avec son mélangeur bleu" loading="lazy" class="block w-full h-auto">
+                    </a>
+                <figcaption>
+            <p>Atelier de production d&#039;aliments avec son mélangeur bleu</p>
+        </figcaption>
+    </figure>
+</li>
+                                            <li class="break-inside-avoid"><figure class="gallery-card m-0 break-inside-avoid">
+            <a href="/etoile-de-david-front/uploads/galerie/71b5d27d060b2b2283e1269797d58e94.webp" data-lightbox="galerie" data-caption="Mélangeur bleu dans l&#039;atelier de production" class="block overflow-hidden bg-sand ">
+            <img src="/etoile-de-david-front/uploads/galerie/71b5d27d060b2b2283e1269797d58e94-480.webp"  srcset="/etoile-de-david-front/uploads/galerie/71b5d27d060b2b2283e1269797d58e94-480.webp 480w, /etoile-de-david-front/uploads/galerie/71b5d27d060b2b2283e1269797d58e94-960.webp 960w, /etoile-de-david-front/uploads/galerie/71b5d27d060b2b2283e1269797d58e94.webp 1600w" sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"                   width="1600" height="1067"                  alt="Mélangeur bleu dans l&#039;atelier de production" loading="lazy" class="block w-full h-auto">
+                    </a>
+                <figcaption>
+            <p>Mélangeur bleu dans l&#039;atelier de production</p>
+        </figcaption>
+    </figure>
+</li>
+                                            <li class="break-inside-avoid"><figure class="gallery-card m-0 break-inside-avoid">
+            <a href="/etoile-de-david-front/uploads/galerie/01ab002b8ff09d6d4d828891ce0cd8cc.webp" data-lightbox="galerie" data-caption="Mélangeur vertical dans l&#039;atelier" class="block overflow-hidden bg-sand ">
+            <img src="/etoile-de-david-front/uploads/galerie/01ab002b8ff09d6d4d828891ce0cd8cc-480.webp"  srcset="/etoile-de-david-front/uploads/galerie/01ab002b8ff09d6d4d828891ce0cd8cc-480.webp 480w, /etoile-de-david-front/uploads/galerie/01ab002b8ff09d6d4d828891ce0cd8cc-960.webp 960w, /etoile-de-david-front/uploads/galerie/01ab002b8ff09d6d4d828891ce0cd8cc.webp 1067w" sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"                   width="1067" height="1600"                  alt="Mélangeur vertical dans l&#039;atelier" loading="lazy" class="block w-full h-auto">
+                    </a>
+                <figcaption>
+            <p>Mélangeur vertical dans l&#039;atelier</p>
+        </figcaption>
+    </figure>
+</li>
+                                            <li class="break-inside-avoid"><figure class="gallery-card m-0 break-inside-avoid">
+            <a href="/etoile-de-david-front/uploads/galerie/e606feb6b32f425d590ccf137c20e24b.webp" data-lightbox="galerie" data-caption="Moteur et broyeur dans l&#039;atelier de production" class="block overflow-hidden bg-sand ">
+            <img src="/etoile-de-david-front/uploads/galerie/e606feb6b32f425d590ccf137c20e24b-480.webp"  srcset="/etoile-de-david-front/uploads/galerie/e606feb6b32f425d590ccf137c20e24b-480.webp 480w, /etoile-de-david-front/uploads/galerie/e606feb6b32f425d590ccf137c20e24b-960.webp 960w, /etoile-de-david-front/uploads/galerie/e606feb6b32f425d590ccf137c20e24b.webp 1067w" sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"                   width="1067" height="1600"                  alt="Moteur et broyeur dans l&#039;atelier de production" loading="lazy" class="block w-full h-auto">
+                    </a>
+                <figcaption>
+            <p>Moteur et broyeur dans l&#039;atelier de production</p>
+        </figcaption>
+    </figure>
+</li>
+                                            <li class="break-inside-avoid"><figure class="gallery-card m-0 break-inside-avoid">
+            <a href="/etoile-de-david-front/uploads/galerie/cfd64670d310e59d9616aeee26223847.webp" data-lightbox="galerie" data-caption="Mélangeur vertical bleu dans l&#039;atelier" class="block overflow-hidden bg-sand ">
+            <img src="/etoile-de-david-front/uploads/galerie/cfd64670d310e59d9616aeee26223847-480.webp"  srcset="/etoile-de-david-front/uploads/galerie/cfd64670d310e59d9616aeee26223847-480.webp 480w, /etoile-de-david-front/uploads/galerie/cfd64670d310e59d9616aeee26223847-960.webp 960w, /etoile-de-david-front/uploads/galerie/cfd64670d310e59d9616aeee26223847.webp 1067w" sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"                   width="1067" height="1600"                  alt="Mélangeur vertical bleu dans l&#039;atelier" loading="lazy" class="block w-full h-auto">
+                    </a>
+                <figcaption>
+            <p>Mélangeur vertical bleu dans l&#039;atelier</p>
+        </figcaption>
+    </figure>
+</li>
+                                            <li class="break-inside-avoid"><figure class="gallery-card m-0 break-inside-avoid">
+            <a href="/etoile-de-david-front/uploads/galerie/e3dd4cc422e5a3f2931193da707d4e54.webp" data-lightbox="galerie" data-caption="Affiche : additifs Selko en vente ici" class="block overflow-hidden bg-sand ">
+            <img src="/etoile-de-david-front/uploads/galerie/e3dd4cc422e5a3f2931193da707d4e54-480.webp"  srcset="/etoile-de-david-front/uploads/galerie/e3dd4cc422e5a3f2931193da707d4e54-480.webp 480w, /etoile-de-david-front/uploads/galerie/e3dd4cc422e5a3f2931193da707d4e54-960.webp 960w, /etoile-de-david-front/uploads/galerie/e3dd4cc422e5a3f2931193da707d4e54.webp 1067w" sizes="(min-width: 64rem) 33vw, (min-width: 40rem) 50vw, 100vw"                   width="1067" height="1600"                  alt="Affiche : additifs Selko en vente ici" loading="lazy" class="block w-full h-auto">
+                    </a>
+                <figcaption>
+            <p>Affiche : additifs Selko en vente ici</p>
+        </figcaption>
+    </figure>
+</li>
+                                    </ul>
+
+                <nav role="navigation" aria-label="Pagination" class="mt-10">
+        <ul class="pager">
+            <li>
+                                    <span class="pager-btn" aria-disabled="true"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg>
+ Précédent</span>
+                            </li>
+                                            <li class="max-sm:hidden">
+                                            <span class="pager-btn" aria-current="page"><span class="sr-only">Page </span>1</span>
+                                    </li>
+                                            <li class="max-sm:hidden">
+                                            <a href="/etoile-de-david-front/galerie/atelier-de-production?page=2" class="pager-btn"><span class="sr-only">Page </span>2</a>
+                                    </li>
+                        <li>
+                                    <a href="/etoile-de-david-front/galerie/atelier-de-production?page=2" rel="next" class="pager-btn">Suivant <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+                            </li>
+        </ul>
+        <p class="mt-3 text-center text-sm text-ink-soft">Page 1 sur 2 · 8 éléments</p>
+    </nav>
+
+                    </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-titre">
+    <div class="container-page grid gap-6 py-12 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:py-14">
+        <div>
+            <div class="title-rule is-start"></div>
+            <h2 id="cta-titre" class="h-section mt-3">Besoin d&#039;un prix ou d&#039;un devis ?</h2>
+            <p class="lede mt-3">Dites-nous ce qu&#039;il vous faut. Nous sommes joignables du lundi au samedi, de 7 h 30 à 18 h 30.</p>
+        </div>
+        <div class="flex flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
+            <a href="/etoile-de-david-front/contact#devis" class="btn btn-primary btn-lg">Demander un devis</a>
+            <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations." class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ WhatsApp <span class="sr-only">(nouvel onglet)</span></a>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="on-navy relative overflow-hidden bg-deep pb-24 pt-14 text-on-navy-soft md:pb-12 md:pt-16">
+
+    <div class="container-page relative grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr] lg:gap-12">
+        <div>
+            <p class="flex items-center gap-2.5 text-xl font-black tracking-tight text-white">
+                <svg class="h-10 w-10 shrink-0" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,5.5 L 63.28,28.5 L 89.84,28.5 L 76.56,51.5 L 89.84,74.5 L 63.28,74.5 L 50,97.5 L 36.72,74.5 L 10.16,74.5 L 23.44,51.5 L 10.16,28.5 L 36.72,28.5 Z M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z"/>
+    <path fill="#FAF7F0" fill-rule="evenodd" d="M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z"/>
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z M50,31.26 L 55.84,41.38 L 67.53,41.38 L 61.69,51.5 L 67.53,61.62 L 55.84,61.62 L 50,71.74 L 44.16,61.62 L 32.47,61.62 L 38.31,51.5 L 32.47,41.38 L 44.16,41.38 Z"/>
+</svg>
+                Étoile de David
+            </p>
+            <p class="mt-3 max-w-xs">Votre partenaire pour un élevage moderne.</p>
+            <address class="mt-5 space-y-3 not-italic">
+                <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+<span>Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette, Yopougon</span></p>
+                <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+<span>Lundi au samedi, 7 h 30 – 18 h 30 (fermé le dimanche)</span></p>
+            </address>
+        </div>
+
+        <nav aria-label="Catalogue">
+            <h2 class="eyebrow">Catalogue</h2>
+            <ul class="mt-2">
+                <li><a href="/etoile-de-david-front/catalogue" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Tous les produits</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Poussins et pintadeaux</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/lapins" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Lapins</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/aliments-pour-volailles" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Aliments pour volailles</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/matieres-premieres" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Matières premières</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Machines de production d&#039;aliments</a></li>
+                            </ul>
+        </nav>
+
+        <nav aria-label="Pages du site">
+            <h2 class="eyebrow">Le site</h2>
+            <ul class="mt-2">
+                                    <li><a href="/etoile-de-david-front" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Accueil</a></li>
+                                    <li><a href="/etoile-de-david-front/a-propos" class="inline-flex min-h-11 items-center hover:text-white hover:underline">À propos</a></li>
+                                    <li><a href="/etoile-de-david-front/nos-activites" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Nos activités</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Catalogue</a></li>
+                                    <li><a href="/etoile-de-david-front/galerie" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Galerie</a></li>
+                                    <li><a href="/etoile-de-david-front/contact" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Contact</a></li>
+                            </ul>
+        </nav>
+
+        <div>
+            <h2 class="eyebrow">Nous joindre</h2>
+            <p class="mt-3">Pour commander ou demander un prix, appelez-nous ou écrivez-nous :</p>
+            <ul class="mt-2">
+                                    <li>
+                        <a href="tel:+2250576449933" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 05 76 44 99 33</a>
+                        <span class="ml-2 text-sm">principal</span>                    </li>
+                                    <li>
+                        <a href="tel:+2250715825452" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 07 15 82 54 52</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2252723587832" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 27 23 58 78 32</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2252724420533" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 27 24 42 05 33</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2250576924003" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 05 76 92 40 03</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2250778482507" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 07 78 48 25 07</a>
+                                            </li>
+                            </ul>
+            <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations." class="btn btn-whatsapp mt-4" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Écrire sur WhatsApp <span class="sr-only">(nouvel onglet)</span></a>
+        </div>
+    </div>
+
+        <div class="container-page relative mt-10">
+                    <p class="mb-4 text-sm">Étoile de David (LE2D) : SARL ivoirienne · au capital de 1 000 000 FCFA · RCCM CI-ABJ-03-2025-B13-02241 · NCC 2500799 M.</p>
+                <div class="flex flex-col gap-x-8 gap-y-1 border-t border-navy-line pt-6 text-sm md:flex-row md:flex-wrap md:items-center">
+            <p>© 2026 Étoile de David</p>
+            <ul class="flex flex-col md:flex-row md:flex-wrap md:gap-x-6">
+                                    <li><a href="/etoile-de-david-front/mentions-legales" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Mentions légales</a></li>
+                                    <li><a href="/etoile-de-david-front/politique-de-confidentialite" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Politique de confidentialité</a></li>
+                                    <li><a href="/etoile-de-david-front/gerer-les-cookies" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Gérer les cookies</a></li>
+                            </ul>
+            <p class="md:ml-auto">Conçu par <a href="https://www.soumahibrahim.com" target="_blank" rel="noopener" class="inline-flex min-h-11 items-center font-bold text-white underline underline-offset-2 hover:no-underline">Soumah Ibrahim Michot<span class="sr-only"> (nouvel onglet)</span></a></p>
+        </div>
+    </div>
+</footer>
+    <div id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-banner-title" aria-describedby="cookie-banner-text" hidden data-cookie-banner>
+    <div class="container-page">
+        <h2 id="cookie-banner-title" class="h-block">Cookies</h2>
+        <p id="cookie-banner-text" class="mt-1 text-[0.9375rem] leading-snug text-ink-soft">Ce site utilise des cookies nécessaires à son fonctionnement. Avec votre accord, nous mesurons aussi les visites et affichons des vidéos ou des cartes externes. Vous pouvez changer votre choix à tout moment.</p>
+        <div class="cookie-custom" data-cookie-custom hidden>
+            <fieldset class="consent-choices" data-consent-choices>
+    <legend class="sr-only">Vos choix de cookies par catégorie</legend>
+    <div class="consent-row">
+        <div><p class="font-black text-navy">Nécessaires</p><p class="text-[0.9375rem] text-ink-soft">Mémorisation de votre choix et sécurité. Toujours actifs : le site ne fonctionne pas sans eux.</p></div>
+        <span class="consent-locked">Toujours actifs</span>
+    </div>
+            <label class="consent-row" for="banner-thirdparty">
+        <div><p class="font-black text-navy">Contenus tiers</p><p class="text-[0.9375rem] text-ink-soft">Vidéos YouTube et Facebook : chargées seulement quand vous cliquez dessus et acceptez.</p></div>
+        <input type="checkbox" id="banner-thirdparty" data-consent-category="thirdparty" class="consent-switch">
+    </label>
+</fieldset>
+            <button type="button" class="btn btn-blue btn-sm mt-3" data-consent-save>Enregistrer mes choix</button>
+        </div>
+        <div class="cookie-actions">
+            <button type="button" class="btn btn-blue btn-sm" data-consent-accept>Tout accepter</button>
+            <button type="button" class="btn btn-blue btn-sm" data-consent-refuse>Tout refuser</button>
+            <button type="button" class="btn btn-blue btn-sm" data-consent-customize aria-expanded="false">Personnaliser</button>
+            <a href="/etoile-de-david-front/gerer-les-cookies" class="inline-flex min-h-11 items-center font-bold text-royal underline underline-offset-2">En savoir plus</a>
+        </div>
+    </div>
+</div>
+    
+    <script type="application/json" id="consent-config" nonce="U1KEjCwrVL4HhBtfbabAFtxd">{"ga4":null,"pixel":null,"months":6}</script>
+    <aside aria-label="Discuter sur WhatsApp"><a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations."
+   target="_blank" rel="noopener noreferrer" data-track="whatsapp"
+   class="btn btn-whatsapp whatsapp-float fixed right-4 z-40 shadow-float">
+    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+    WhatsApp <span class="sr-only">(nouvel onglet)</span>
+</a>
+</aside>
+    <aside aria-label="Haut de la page">
+    <button type="button" class="to-top" data-to-top hidden aria-label="Remonter en haut de la page">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 15 6-6 6 6"/></svg>
+    </button>
+</aside>
+</body>
+</html>

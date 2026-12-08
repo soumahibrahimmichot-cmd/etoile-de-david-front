@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta name="robots" content="noindex"><script>
+(function(){var B='/etoile-de-david-front';
+// adresses construites en JavaScript : on les replace sous le dossier du site
+function fix(u){return u&&u[0]==='/'&&u[1]!=='/'&&u!==B&&u.indexOf(B+'/')!==0?B+u:u;}
+function node(n){if(n.nodeType!==1)return;['src','poster'].forEach(function(k){var v=n.getAttribute(k),f=fix(v);if(v&&f!==v)n.setAttribute(k,f);});
+var s=n.getAttribute('srcset');if(s){var f=s.split(',').map(function(x){return fix(x.trim())}).join(', ');if(f!==s.trim())n.setAttribute('srcset',f);}
+var c=n.getAttribute('style');if(c&&c.indexOf('url(')>-1){var g=c.replace(/url\((["']?)(\/[^)"']*)/g,function(m,q,u){return 'url('+q+fix(u)});if(g!==c)n.setAttribute('style',g);}}
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='attributes')node(m.target);else m.addedNodes.forEach(function(n){node(n);if(n.querySelectorAll)n.querySelectorAll('[src],[srcset],[style],[poster]').forEach(node);});});})
+.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','srcset','style','poster']});
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||e.ctrlKey||e.metaKey)return;
+var h=a.getAttribute('href');if(!h||h[0]!=='/'||h[1]==='/')return;e.preventDefault();e.stopImmediatePropagation();
+location.href=(h===B||h.indexOf(B+'/')===0)?h:B+h;},true);
+addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();alert('Version de démonstration : ce formulaire n\u2019envoie rien.');},true);
+})();
+</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Politique de confidentialité — Étoile de David</title>
+    <meta name="description" content="Comment Étoile de David collecte, utilise et protège vos données personnelles, et comment exercer vos droits.">
+            <link rel="canonical" href="/etoile-de-david-front/politique-de-confidentialite">
+    
+            <link rel="icon" href="/etoile-de-david-front/favicon.svg" type="image/svg+xml">
+        <link rel="icon" href="/etoile-de-david-front/images/favicon-32.png" type="image/png" sizes="32x32">
+        <link rel="apple-touch-icon" href="/etoile-de-david-front/images/apple-touch-icon.png">
+    
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Étoile de David">
+    <meta property="og:title" content="Politique de confidentialité — Étoile de David">
+    <meta property="og:description" content="Comment Étoile de David collecte, utilise et protège vos données personnelles, et comment exercer vos droits.">
+    <meta property="og:url" content="/etoile-de-david-front/politique-de-confidentialite">
+            <meta property="og:image" content="/etoile-de-david-front/images/partage-societe-etoile-de-david.jpg">
+                    <meta property="og:image:width" content="1200">
+            <meta property="og:image:height" content="630">
+            <meta property="og:image:alt" content="Façade de la boutique Société Étoile de David à Yopougon">
+                <meta name="twitter:card" content="summary_large_image">
+    
+            <script type="application/ld+json" nonce="YvGelKvjWlV6M46vd4LluJkn">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"/etoile-de-david-front#entreprise","name":"Étoile de David","alternateName":"LE2D","slogan":"Votre partenaire pour un élevage moderne.","url":"/etoile-de-david-front","image":"/etoile-de-david-front/images/logo-le2d.png","telephone":"+225 05 76 44 99 33","contactPoint":[{"@type":"ContactPoint","telephone":"+225 05 76 44 99 33","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 07 15 82 54 52","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 27 23 58 78 32","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 27 24 42 05 33","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 05 76 92 40 03","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"},{"@type":"ContactPoint","telephone":"+225 07 78 48 25 07","contactType":"customer service","areaServed":"CI","availableLanguage":"fr"}],"address":{"@type":"PostalAddress","streetAddress":"Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette","addressLocality":"Yopougon","addressCountry":"CI"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:30","closes":"18:30"}]}</script>
+            <script type="application/ld+json" nonce="YvGelKvjWlV6M46vd4LluJkn">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"/etoile-de-david-front"},{"@type":"ListItem","position":2,"name":"Politique de confidentialité","item":"/etoile-de-david-front/politique-de-confidentialite"}]}</script>
+    
+    
+    <script nonce="YvGelKvjWlV6M46vd4LluJkn">document.documentElement.classList.add('js')</script>
+
+    <link rel="preload" href="/etoile-de-david-front/build/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="preload" as="style" href="/etoile-de-david-front/build/assets/public-iam4y7ej.css" nonce="YvGelKvjWlV6M46vd4LluJkn" /><link rel="modulepreload" as="script" href="/etoile-de-david-front/build/assets/public-DUBtgcGW.js" nonce="YvGelKvjWlV6M46vd4LluJkn" /><link rel="modulepreload" as="script" href="/etoile-de-david-front/build/assets/preload-helper-odF-skvc.js" nonce="YvGelKvjWlV6M46vd4LluJkn" /><link rel="stylesheet" href="/etoile-de-david-front/build/assets/public-iam4y7ej.css" nonce="YvGelKvjWlV6M46vd4LluJkn" /><script type="module" src="/etoile-de-david-front/build/assets/public-DUBtgcGW.js" nonce="YvGelKvjWlV6M46vd4LluJkn"></script>
+<script nonce="YvGelKvjWlV6M46vd4LluJkn">
+     window.addEventListener('load', () => window.setTimeout(() => {
+        const makeLink = (asset) => {
+            const link = document.createElement('link')
+
+            Object.keys(asset).forEach((attribute) => {
+                link.setAttribute(attribute, asset[attribute])
+            })
+
+            return link
+        }
+
+        const loadNext = (assets, count) => window.setTimeout(() => {
+            if (count > assets.length) {
+                count = assets.length
+
+                if (count === 0) {
+                    return
+                }
+            }
+
+            const fragment = new DocumentFragment
+
+            while (count > 0) {
+                const link = makeLink(assets.shift())
+                fragment.append(link)
+                count--
+
+                if (assets.length) {
+                    link.onload = () => loadNext(assets, 1)
+                    link.onerror = () => loadNext(assets, 1)
+                }
+            }
+
+            document.head.append(fragment)
+        })
+
+        loadNext(JSON.parse('[{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/carousel-Xeb2zRtg.js\u0022,\u0022nonce\u0022:\u0022YvGelKvjWlV6M46vd4LluJkn\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/forms-DhI_V38l.js\u0022,\u0022nonce\u0022:\u0022YvGelKvjWlV6M46vd4LluJkn\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/video-Dtpiui0x.js\u0022,\u0022nonce\u0022:\u0022YvGelKvjWlV6M46vd4LluJkn\u0022,\u0022fetchpriority\u0022:\u0022low\u0022},{\u0022rel\u0022:\u0022prefetch\u0022,\u0022as\u0022:\u0022script\u0022,\u0022href\u0022:\u0022\\\/build\\\/assets\\\/lightbox-DuAtlOO-.js\u0022,\u0022nonce\u0022:\u0022YvGelKvjWlV6M46vd4LluJkn\u0022,\u0022fetchpriority\u0022:\u0022low\u0022}]'), 3)
+    }))
+</script></head>
+<body>
+        <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <aside class="hidden bg-gold text-sm text-ink lg:block" aria-label="Coordonnées du magasin">
+    <div class="container-page flex min-h-10 items-center justify-between gap-6 whitespace-nowrap">
+        <p class="flex min-w-0 items-center gap-2"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+ <span class="truncate">Marché du km 17, Adiopodoumé, Yopougon</span></p>
+        <div class="flex shrink-0 items-center gap-6">
+            <p class="flex items-center gap-2"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+ Lun–Sam, 7 h 30 – 18 h 30</p>
+                            <a href="tel:+2250576449933" class="inline-flex min-h-11 items-center gap-2 font-bold text-ink hover:text-navy" data-track="phone"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+ +225 05 76 44 99 33</a>
+                        <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations." target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center gap-2 font-bold text-ink hover:text-navy" data-track="whatsapp"><svg class="h-4 w-4 shrink-0 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ WhatsApp<span class="sr-only"> (nouvel onglet)</span></a>
+        </div>
+    </div>
+</aside>
+
+<header class="site-header">
+    <div class="container-page flex flex-wrap items-center justify-between gap-2 lg:flex-nowrap lg:gap-6">
+        <a href="/etoile-de-david-front" class="flex min-h-16 items-center gap-2.5 lg:min-h-20" aria-label="Étoile de David, accueil">
+            <svg class="h-10 w-10 shrink-0 lg:h-11 lg:w-11" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,5.5 L 63.28,28.5 L 89.84,28.5 L 76.56,51.5 L 89.84,74.5 L 63.28,74.5 L 50,97.5 L 36.72,74.5 L 10.16,74.5 L 23.44,51.5 L 10.16,28.5 L 36.72,28.5 Z M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z"/>
+    <path fill="#1F5FAE" fill-rule="evenodd" d="M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z"/>
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z M50,31.26 L 55.84,41.38 L 67.53,41.38 L 61.69,51.5 L 67.53,61.62 L 55.84,61.62 L 50,71.74 L 44.16,61.62 L 32.47,61.62 L 38.31,51.5 L 32.47,41.38 L 44.16,41.38 Z"/>
+</svg>
+            <span class="text-base font-black leading-none tracking-tight text-navy sm:text-lg xl:text-xl">Étoile de David</span>
+        </a>
+
+        <button type="button" class="menu-toggle btn btn-secondary btn-sm" data-menu-toggle aria-expanded="false" aria-controls="menu-principal">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            Menu
+        </button>
+
+        <nav id="menu-principal" data-menu-panel aria-label="Navigation principale" class="menu-panel basis-full pb-5 lg:flex lg:flex-1 lg:basis-auto lg:items-center lg:justify-between lg:pb-0">
+            <ul class="lg:flex lg:items-center lg:gap-1">
+                                    <li>
+                                                    <a href="/etoile-de-david-front"  class="nav-link">Accueil</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/a-propos"  class="nav-link">À propos</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/nos-activites"  class="nav-link">Nos activités</a>
+                                            </li>
+                                    <li>
+                                                    
+                            <div class="nav-split">
+                                <a href="/etoile-de-david-front/catalogue"  class="nav-link nav-split-main ">Catalogue</a>
+                                <details class="nav-dd" data-nav-dd>
+                                    <summary class="nav-link nav-split-caret" aria-label="Afficher les catégories du catalogue">
+                                        <svg class="nav-caret h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="nav-dd-panel">
+                                        <a href="/etoile-de-david-front/catalogue" >Tous les produits</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" >Poussins et pintadeaux</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/lapins" >Lapins</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/aliments-pour-volailles" >Aliments pour volailles</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/matieres-premieres" >Matières premières</a>
+                                                                                    <a href="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" >Machines de production d&#039;aliments</a>
+                                                                            </div>
+                                </details>
+                            </div>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/galerie"  class="nav-link">Galerie</a>
+                                            </li>
+                                    <li>
+                                                    <a href="/etoile-de-david-front/contact"  class="nav-link">Contact</a>
+                                            </li>
+                            </ul>
+
+            <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:mt-0 lg:block">
+                <a href="/etoile-de-david-front/contact#devis" class="btn btn-blue btn-sm w-full lg:w-auto" data-track="devis">Demander un devis</a>
+                                    <a href="tel:+2250576449933" class="btn btn-secondary btn-sm w-full lg:hidden" data-track="phone"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+ Appeler</a>
+                            </div>
+        </nav>
+    </div>
+</header>
+
+    
+    <script nonce="YvGelKvjWlV6M46vd4LluJkn">
+        (function () {
+            var toggle = document.querySelector('[data-menu-toggle]');
+            var panel = document.querySelector('[data-menu-panel]');
+            if (!toggle || !panel) return;
+            function setOpen(open) {
+                toggle.setAttribute('aria-expanded', String(open));
+                if (open) panel.setAttribute('data-open', ''); else panel.removeAttribute('data-open');
+            }
+            toggle.addEventListener('click', function () { setOpen(toggle.getAttribute('aria-expanded') !== 'true'); });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); }
+            });
+            document.addEventListener('click', function (e) {
+                if (!panel.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+            });
+        })();
+    </script>
+
+    <main id="contenu" tabindex="-1" class="focus:outline-none">
+        <div class="page-head">
+    <div class="container-page relative py-8 md:py-12">
+        <nav aria-label="Fil d'Ariane" class="text-sm text-ink-soft">
+    <ol class="flex flex-wrap items-center gap-x-2">
+                    <li class="flex items-center gap-2">
+                                    <a href="/etoile-de-david-front" class="inline-flex min-h-11 items-center underline-offset-2 hover:underline">Accueil</a>
+                    <span aria-hidden="true">/</span>
+                            </li>
+                    <li class="flex items-center gap-2">
+                                    <span aria-current="page" class="font-semibold text-ink">Politique de confidentialité</span>
+                            </li>
+            </ol>
+</nav>
+                <h1 class="h-page mt-2">Politique de confidentialité</h1>
+            </div>
+</div>
+
+    <section class="section">
+        <div class="container-page">
+            <div class="prose-site legal-prose"><h2>Qui est responsable de vos données</h2>
+<p><strong>Étoile de David</strong>, connue sous le sigle LE2D, est responsable des données personnelles collectées sur le site etoilededavid.net. Nous vendons des aliments de volailles, des poussins, des pintadeaux, des lapins, des matières premières et des machines de production d'aliments.</p>
+<p>Cette page explique ce que nous faisons de vos données quand vous visitez le site, nous écrivez ou demandez un devis.</p>
+<ul>
+<li>Adresse : Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette, Yopougon</li>
+<li>Téléphones : +225 05 76 44 99 33, +225 07 15 82 54 52, +225 27 23 58 78 32, +225 27 24 42 05 33, +225 05 76 92 40 03, +225 07 78 48 25 07</li>
+<li>E-mail : <a href="mailto:contact@etoilededavid.net">contact@etoilededavid.net</a></li>
+</ul>
+<h2>Quelles données nous collectons</h2>
+<p>Le site est une vitrine et un catalogue. Il n'y a ni paiement en ligne, ni panier, ni compte client. Nous collectons donc peu de données.</p>
+<h3>Les formulaires de contact et de demande de devis</h3>
+<p>Quand vous remplissez un formulaire, vous nous donnez :</p>
+<ul>
+<li>votre nom ou le nom de votre entreprise ;</li>
+<li>votre numéro de téléphone ;</li>
+<li>votre adresse e-mail (facultative) ;</li>
+<li>votre localisation ;</li>
+<li>les produits et les quantités que vous souhaitez ;</li>
+<li>votre message ;</li>
+<li>votre souhait d'être livré, ou non.</li>
+</ul>
+<p>La société reçoit chaque demande par e-mail. Si vous avez laissé votre adresse e-mail, nous vous envoyons aussi un e-mail de confirmation.</p>
+<h3>Les clics WhatsApp et téléphone</h3>
+<p>Vous pouvez commander par WhatsApp ou nous appeler depuis le site. Les messages que vous envoyez sur WhatsApp passent par WhatsApp, pas par le site. Nous mesurons le nombre de clics sur les boutons WhatsApp et téléphone seulement si vous avez accepté les cookies de mesure.</p>
+<h3>Les cookies</h3>
+<p>Des cookies peuvent être enregistrés selon vos choix (voir la section Cookies plus bas).</p>
+<h3>Les journaux techniques</h3>
+<p>Le serveur qui héberge le site enregistre automatiquement des informations techniques : adresse IP, date et heure de la visite, pages consultées, type d'appareil et de navigateur. Ces journaux servent à faire fonctionner et à protéger le site.</p>
+<h2>Pourquoi nous utilisons vos données</h2>
+<p>Nous utilisons vos données pour :</p>
+<ul>
+<li>répondre à vos messages et à vos demandes de devis ;</li>
+<li>vous confirmer la réception de votre demande ;</li>
+<li>vous donner les prix, les disponibilités et les conditions de livraison ;</li>
+<li>faire fonctionner le site et le protéger contre les abus ;</li>
+<li>comprendre quelles pages sont utiles et améliorer le site, si vous acceptez la mesure d'audience ;</li>
+<li>mesurer l'efficacité de nos publicités, si vous acceptez les cookies marketing.</li>
+</ul>
+<h2>Sur quelle base nous les utilisons</h2>
+<p>Nous nous appuyons sur deux bases.</p>
+<ul>
+<li><strong>Votre consentement.</strong> Il concerne les cookies de mesure d'audience, les cookies marketing et les contenus tiers. Vous pouvez le retirer à tout moment. Quand vous envoyez un formulaire, vous nous transmettez volontairement vos informations pour que nous vous répondions.</li>
+<li><strong>Notre intérêt légitime.</strong> Il concerne le suivi de vos demandes commerciales, la sécurité du site (journaux techniques) et les cookies nécessaires à son fonctionnement.</li>
+</ul>
+<h2>Combien de temps nous les gardons</h2>
+<ul>
+<li><strong>Demandes de devis et messages :</strong> 3 ans après notre dernier contact avec vous.</li>
+<li><strong>Choix de cookies :</strong> 6 mois. Ensuite, nous vous redemandons votre choix.</li>
+<li><strong>Journaux techniques :</strong> selon la durée fixée par l'hébergeur, limitée à ce qui est nécessaire à la sécurité et au bon fonctionnement du site.</li>
+<li><strong>Cookies de mesure et de marketing :</strong> selon la durée propre à chaque outil.</li>
+</ul>
+<p>Passé ces délais, nous supprimons vos données ou nous les rendons anonymes. Vous pouvez aussi demander leur suppression avant.</p>
+<h2>Qui reçoit vos données</h2>
+<p>Vos données sont destinées à :</p>
+<ul>
+<li><strong>la société Étoile de David</strong>, qui lit vos demandes et vous répond ;</li>
+<li><strong>l'hébergeur du site</strong>, qui stocke le site et ses journaux techniques ;</li>
+<li><strong>le prestataire d'envoi des e-mails</strong>, par lequel passent les notifications et les confirmations.</li>
+</ul>
+<p>Nous ne vendons pas vos données. Nous ne les cédons pas à des tiers à des fins commerciales.</p>
+<p>Si vous acceptez la mesure d'audience ou le marketing, Google ou Meta reçoivent des informations sur votre navigation, selon l'outil activé. Si vous lisez une vidéo YouTube ou Facebook, ce service reçoit aussi des informations. Certains de ces prestataires peuvent se trouver hors de Côte d'Ivoire.</p>
+<h2>Vos droits</h2>
+<p>La loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel vous donne plusieurs droits :</p>
+<ul>
+<li><strong>Accès :</strong> savoir quelles données nous avons sur vous et en obtenir une copie ;</li>
+<li><strong>Rectification :</strong> corriger une donnée fausse ou incomplète ;</li>
+<li><strong>Suppression :</strong> demander l'effacement de vos données ;</li>
+<li><strong>Opposition :</strong> refuser que vos données soient utilisées, notamment pour de la prospection.</li>
+</ul>
+<p>Vous pouvez aussi retirer votre consentement aux cookies à tout moment sur la page <a href="/etoile-de-david-front/gerer-les-cookies">Gérer les cookies</a>.</p>
+<p>Pour exercer vos droits, contactez-nous :</p>
+<ul>
+<li>Par e-mail : <a href="mailto:contact@etoilededavid.net">contact@etoilededavid.net</a></li>
+<li>Par téléphone : +225 05 76 44 99 33</li>
+<li>Par la page <a href="/etoile-de-david-front/contact">Contact</a></li>
+</ul>
+<p>Indiquez votre nom et le numéro de téléphone ou l'adresse e-mail que vous avez utilisés, pour que nous retrouvions vos données. Nous pouvons vous demander une preuve d'identité. Nous vous répondons dès que possible.</p>
+<p>Si vous pensez que vos droits ne sont pas respectés, vous pouvez saisir l'ARTCI (Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire), l'autorité chargée de la protection des données personnelles en Côte d'Ivoire.</p>
+<h2>Sécurité</h2>
+<p>Nous prenons des mesures pour protéger vos données :</p>
+<ul>
+<li>le site utilise une connexion sécurisée ;</li>
+<li>l'accès aux demandes est limité aux personnes qui en ont besoin ;</li>
+<li>des sauvegardes sont réalisées.</li>
+</ul>
+<p>Aucune méthode n'est sûre à 100 %. Si un incident touchait vos données, nous prendrions les mesures nécessaires et préviendrions les personnes concernées ainsi que l'ARTCI lorsque la loi l'exige.</p>
+<h2>Cookies</h2>
+<p>Un cookie est un petit fichier enregistré sur votre téléphone ou votre ordinateur. À votre première visite, une bannière vous demande de choisir. Il existe quatre catégories.</p>
+<ul>
+<li><strong>Nécessaires :</strong> session, sécurité et mémorisation de votre choix. Ils sont toujours actifs, car le site ne fonctionne pas sans eux.</li>
+<li><strong>Mesure d'audience :</strong> Google Analytics 4, utilisé seulement s'il est activé sur le site et si vous l'acceptez. Il nous indique quelles pages sont consultées.</li>
+<li><strong>Marketing :</strong> Meta Pixel, utilisé seulement s'il est activé et si vous l'acceptez. Il peut enregistrer ces actions : envoi d'un formulaire de contact, clic sur WhatsApp, clic sur le téléphone, consultation d'une fiche produit.</li>
+<li><strong>Contenus tiers :</strong> vidéos YouTube et Facebook. Elles ne sont chargées que lorsque vous cliquez pour les lire.</li>
+</ul>
+<p>Votre choix est conservé 6 mois, puis nous vous le redemandons. Vous pouvez le modifier à tout moment sur la page <a href="/etoile-de-david-front/gerer-les-cookies">Gérer les cookies</a>.</p>
+<p>Refuser les cookies facultatifs ne vous empêche pas d'utiliser le site, de demander un devis ou de nous écrire sur WhatsApp.</p>
+<h2>Modifications de la politique</h2>
+<p>Nous pouvons modifier cette politique si le site, nos pratiques ou la loi changent. La version publiée sur cette page est la version en vigueur. La date de dernière mise à jour figure en bas de page.</p>
+<p>Dernière mise à jour : novembre 2026</p>
+</div>
+
+            <p class="mt-10 max-w-[46rem] border-t border-line pt-6">
+                <a href="/etoile-de-david-front/gerer-les-cookies" class="inline-flex min-h-11 items-center font-semibold text-royal underline underline-offset-2">Gérer les cookies</a>
+            </p>
+        </div>
+    </section>
+    </main>
+
+    <footer class="on-navy relative overflow-hidden bg-deep pb-24 pt-14 text-on-navy-soft md:pb-12 md:pt-16">
+
+    <div class="container-page relative grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr] lg:gap-12">
+        <div>
+            <p class="flex items-center gap-2.5 text-xl font-black tracking-tight text-white">
+                <svg class="h-10 w-10 shrink-0" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,5.5 L 63.28,28.5 L 89.84,28.5 L 76.56,51.5 L 89.84,74.5 L 63.28,74.5 L 50,97.5 L 36.72,74.5 L 10.16,74.5 L 23.44,51.5 L 10.16,28.5 L 36.72,28.5 Z M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z"/>
+    <path fill="#FAF7F0" fill-rule="evenodd" d="M50,8.72 L 62.35,30.11 L 87.05,30.11 L 74.7,51.5 L 87.05,72.89 L 62.35,72.89 L 50,94.28 L 37.65,72.89 L 12.95,72.89 L 25.3,51.5 L 12.95,30.11 L 37.65,30.11 Z M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z"/>
+    <path fill="#C8991E" fill-rule="evenodd" d="M50,28.5 L 56.64,40 L 69.92,40 L 63.28,51.5 L 69.92,63 L 56.64,63 L 50,74.5 L 43.36,63 L 30.08,63 L 36.72,51.5 L 30.08,40 L 43.36,40 Z M50,31.26 L 55.84,41.38 L 67.53,41.38 L 61.69,51.5 L 67.53,61.62 L 55.84,61.62 L 50,71.74 L 44.16,61.62 L 32.47,61.62 L 38.31,51.5 L 32.47,41.38 L 44.16,41.38 Z"/>
+</svg>
+                Étoile de David
+            </p>
+            <p class="mt-3 max-w-xs">Votre partenaire pour un élevage moderne.</p>
+            <address class="mt-5 space-y-3 not-italic">
+                <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+<span>Route de Dabou, Adiopodoumé, marché du km 17, à 20 m de la boulangerie Roi de la Baguette, Yopougon</span></p>
+                <p class="flex gap-3"><svg class="mt-1 h-5 w-5 shrink-0 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+<span>Lundi au samedi, 7 h 30 – 18 h 30 (fermé le dimanche)</span></p>
+            </address>
+        </div>
+
+        <nav aria-label="Catalogue">
+            <h2 class="eyebrow">Catalogue</h2>
+            <ul class="mt-2">
+                <li><a href="/etoile-de-david-front/catalogue" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Tous les produits</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/poussins-et-pintadeaux" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Poussins et pintadeaux</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/lapins" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Lapins</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/aliments-pour-volailles" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Aliments pour volailles</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/matieres-premieres" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Matières premières</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue/machines-de-production-d-aliments" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Machines de production d&#039;aliments</a></li>
+                            </ul>
+        </nav>
+
+        <nav aria-label="Pages du site">
+            <h2 class="eyebrow">Le site</h2>
+            <ul class="mt-2">
+                                    <li><a href="/etoile-de-david-front" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Accueil</a></li>
+                                    <li><a href="/etoile-de-david-front/a-propos" class="inline-flex min-h-11 items-center hover:text-white hover:underline">À propos</a></li>
+                                    <li><a href="/etoile-de-david-front/nos-activites" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Nos activités</a></li>
+                                    <li><a href="/etoile-de-david-front/catalogue" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Catalogue</a></li>
+                                    <li><a href="/etoile-de-david-front/galerie" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Galerie</a></li>
+                                    <li><a href="/etoile-de-david-front/contact" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Contact</a></li>
+                            </ul>
+        </nav>
+
+        <div>
+            <h2 class="eyebrow">Nous joindre</h2>
+            <p class="mt-3">Pour commander ou demander un prix, appelez-nous ou écrivez-nous :</p>
+            <ul class="mt-2">
+                                    <li>
+                        <a href="tel:+2250576449933" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 05 76 44 99 33</a>
+                        <span class="ml-2 text-sm">principal</span>                    </li>
+                                    <li>
+                        <a href="tel:+2250715825452" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 07 15 82 54 52</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2252723587832" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 27 23 58 78 32</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2252724420533" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 27 24 42 05 33</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2250576924003" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 05 76 92 40 03</a>
+                                            </li>
+                                    <li>
+                        <a href="tel:+2250778482507" class="inline-flex min-h-11 items-center font-bold text-white hover:underline" data-track="phone">+225 07 78 48 25 07</a>
+                                            </li>
+                            </ul>
+            <a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations." class="btn btn-whatsapp mt-4" target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+ Écrire sur WhatsApp <span class="sr-only">(nouvel onglet)</span></a>
+        </div>
+    </div>
+
+        <div class="container-page relative mt-10">
+                    <p class="mb-4 text-sm">Étoile de David (LE2D) : SARL ivoirienne · au capital de 1 000 000 FCFA · RCCM CI-ABJ-03-2025-B13-02241 · NCC 2500799 M.</p>
+                <div class="flex flex-col gap-x-8 gap-y-1 border-t border-navy-line pt-6 text-sm md:flex-row md:flex-wrap md:items-center">
+            <p>© 2026 Étoile de David</p>
+            <ul class="flex flex-col md:flex-row md:flex-wrap md:gap-x-6">
+                                    <li><a href="/etoile-de-david-front/mentions-legales" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Mentions légales</a></li>
+                                    <li><a href="/etoile-de-david-front/politique-de-confidentialite" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Politique de confidentialité</a></li>
+                                    <li><a href="/etoile-de-david-front/gerer-les-cookies" class="inline-flex min-h-11 items-center hover:text-white hover:underline">Gérer les cookies</a></li>
+                            </ul>
+            <p class="md:ml-auto">Conçu par <a href="https://www.soumahibrahim.com" target="_blank" rel="noopener" class="inline-flex min-h-11 items-center font-bold text-white underline underline-offset-2 hover:no-underline">Soumah Ibrahim Michot<span class="sr-only"> (nouvel onglet)</span></a></p>
+        </div>
+    </div>
+</footer>
+    <div id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-banner-title" aria-describedby="cookie-banner-text" hidden data-cookie-banner>
+    <div class="container-page">
+        <h2 id="cookie-banner-title" class="h-block">Cookies</h2>
+        <p id="cookie-banner-text" class="mt-1 text-[0.9375rem] leading-snug text-ink-soft">Ce site utilise des cookies nécessaires à son fonctionnement. Avec votre accord, nous mesurons aussi les visites et affichons des vidéos ou des cartes externes. Vous pouvez changer votre choix à tout moment.</p>
+        <div class="cookie-custom" data-cookie-custom hidden>
+            <fieldset class="consent-choices" data-consent-choices>
+    <legend class="sr-only">Vos choix de cookies par catégorie</legend>
+    <div class="consent-row">
+        <div><p class="font-black text-navy">Nécessaires</p><p class="text-[0.9375rem] text-ink-soft">Mémorisation de votre choix et sécurité. Toujours actifs : le site ne fonctionne pas sans eux.</p></div>
+        <span class="consent-locked">Toujours actifs</span>
+    </div>
+            <label class="consent-row" for="banner-thirdparty">
+        <div><p class="font-black text-navy">Contenus tiers</p><p class="text-[0.9375rem] text-ink-soft">Vidéos YouTube et Facebook : chargées seulement quand vous cliquez dessus et acceptez.</p></div>
+        <input type="checkbox" id="banner-thirdparty" data-consent-category="thirdparty" class="consent-switch">
+    </label>
+</fieldset>
+            <button type="button" class="btn btn-blue btn-sm mt-3" data-consent-save>Enregistrer mes choix</button>
+        </div>
+        <div class="cookie-actions">
+            <button type="button" class="btn btn-blue btn-sm" data-consent-accept>Tout accepter</button>
+            <button type="button" class="btn btn-blue btn-sm" data-consent-refuse>Tout refuser</button>
+            <button type="button" class="btn btn-blue btn-sm" data-consent-customize aria-expanded="false">Personnaliser</button>
+            <a href="/etoile-de-david-front/gerer-les-cookies" class="inline-flex min-h-11 items-center font-bold text-royal underline underline-offset-2">En savoir plus</a>
+        </div>
+    </div>
+</div>
+    
+    <script type="application/json" id="consent-config" nonce="YvGelKvjWlV6M46vd4LluJkn">{"ga4":null,"pixel":null,"months":6}</script>
+    <aside aria-label="Discuter sur WhatsApp"><a href="https://wa.me/2250576449933?text=Bonjour%20%C3%89toile%20de%20David%2C%0AJe%20souhaite%20avoir%20des%20informations."
+   target="_blank" rel="noopener noreferrer" data-track="whatsapp"
+   class="btn btn-whatsapp whatsapp-float fixed right-4 z-40 shadow-float">
+    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+    WhatsApp <span class="sr-only">(nouvel onglet)</span>
+</a>
+</aside>
+    <aside aria-label="Haut de la page">
+    <button type="button" class="to-top" data-to-top hidden aria-label="Remonter en haut de la page">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 15 6-6 6 6"/></svg>
+    </button>
+</aside>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{I as e,_ as t,j as n,l as r,m as i,w as a}from"./app-BTrgiR2y.js";var o={class:`text-sm text-red-600`},s={__name:`InputError`,props:{message:{type:String}},setup(s){return(c,l)=>n((a(),t(`div`,null,[i(`p`,o,e(s.message),1)],512)),[[r,s.message]])}};export{s as t};
